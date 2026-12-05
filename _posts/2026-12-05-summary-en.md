@@ -9,606 +9,612 @@ lang: en
 
 ---
 
-1. [Unsloth v0.1.929-beta adds Qwen4-35B-A3B support and LoRA training on GGUFs](#item-1) ⭐️ 8.0/10
-2. [Did AI rediscover an elliptic-curve attack the NSA knew about since 2015?](#item-2) ⭐️ 8.0/10
-3. [Anthropic Proposes Pretraining Loss as Shared Frontier Capability Metric](#item-3) ⭐️ 8.0/10
-4. [Noema Essay Frames AI Reliance as &\#x27;Intellectual Debt&\#x27;](#item-4) ⭐️ 8.0/10
-5. [Weavon: 99.93% Pandoc-Compatible Rust Rewrite, 15-50x Faster, No TeX Live](#item-5) ⭐️ 8.0/10
-6. [Researcher Nearly Recovers eMudhra ECDSA Key With d=4](#item-6) ⭐️ 8.0/10
-7. [US Bank Sites Leak Hashed SSNs to Reddit and X Ad Trackers](#item-7) ⭐️ 8.0/10
-8. [Unsloth v0.1.928-beta Adds Qwen4-35B-A3B Support and GGUF LoRA Training](#item-8) ⭐️ 7.0/10
-9. [Claude Still Falls for Old Jailbreak Exploits, Raising Doubts on LLM Safety](#item-9) ⭐️ 7.0/10
-10. [OpenVolCap: Open-Source DIY Volumetric Capture Built on Raspberry Pi Cameras](#item-10) ⭐️ 7.0/10
-11. [A Field Guide to the Spectrum From Hand-Written Code to &\#x27;Vibe Coding&\#x27;](#item-11) ⭐️ 7.0/10
-12. [A threadless OS design built on the Actor Model](#item-12) ⭐️ 7.0/10
-13. [Got PQC? Readiness Checker Sparks Debate on Post-Quantum Migration](#item-13) ⭐️ 7.0/10
-14. [Wax brings a Rust-like, bidirectional syntax to WebAssembly](#item-14) ⭐️ 7.0/10
-15. [Darling adds Steam and WebKit support, eyes Mac OS 9](#item-15) ⭐️ 7.0/10
-16. [Visualizing Hacker News Who&\#x27;s Hiring Trends](#item-16) ⭐️ 7.0/10
-17. [Musk Admits Tesla&\#x27;s HW3 Self-Driving Chip Shipped With a Hardware Defect](#item-17) ⭐️ 7.0/10
-18. [Unsloth v0.1.927-beta adds Qwen4-35B-A3B support, GGUF LoRA training and new engines](#item-18) ⭐️ 6.0/10
-19. [CleanYourTV Strips Ads and Bloatware from Android TV and Google TV](#item-19) ⭐️ 6.0/10
-20. [Mozilla&\#x27;s MZLA Rebrands as Thunderbird Technologies Corporation](#item-20) ⭐️ 6.0/10
-21. [Unverified rumor claims ECC P-256 is broken amid NSA post-quantum advisory](#item-21) ⭐️ 6.0/10
-22. [Pen-Plotting Bitcoin&\#x27;s secp256k1 Elliptic Curve](#item-22) ⭐️ 6.0/10
-23. [HN Debates Essay on the Rising Cost of Avoiding Embarrassing Work](#item-23) ⭐️ 6.0/10
-24. [Digital Antiquarian Retrospective Revisits Classic CRPG Icewind Dale](#item-24) ⭐️ 6.0/10
-25. [Multiverse Computing&\#x27;s Ash compresses π0.5 robotics model to 1.5B for edge](#item-25) ⭐️ 6.0/10
+1. [Did AI rediscover an ECC attack the NSA has known since 2015?](#item-1) ⭐️ 8.0/10
+2. [Anthropic Proposes Pretraining Loss as a Shared Metric to Pace Frontier AI](#item-2) ⭐️ 8.0/10
+3. [Noema Essay on &\#x27;Intellectual Debt&\#x27; Sparks Debate Over AI Skill Atrophy](#item-3) ⭐️ 8.0/10
+4. [DbgOS: An Operating System Built Without Threads, Using the Actor Model](#item-4) ⭐️ 8.0/10
+5. [Weavon: A 9.3 MB Rust Rewrite Claiming 99.93% Pandoc Compatibility, 15-50x Faster](#item-5) ⭐️ 8.0/10
+6. [Researcher Recounts Nearly Recovering eMudhra&\#x27;s Trivially Weak ECDSA Key d=4](#item-6) ⭐️ 8.0/10
+7. [US Banks Send Hashed Social Security Numbers to Reddit and X Ad Pixels](#item-7) ⭐️ 8.0/10
+8. [Unsloth v0.1.929-beta adds Qwen4-35B-A3B support, LoRA training on GGUFs, and new inference engines](#item-8) ⭐️ 7.0/10
+9. [Unsloth v0.1.928-beta Adds Qwen4-35B-A3B, GGUF LoRA Training, New Engines](#item-9) ⭐️ 7.0/10
+10. [Unsloth v0.1.927-beta ships Qwen4-35B-A3B support, new engines, GGUF LoRA training](#item-10) ⭐️ 7.0/10
+11. [IEEE Spectrum: Claude Still Falls for Stale Jailbreaks, Igniting Debate](#item-11) ⭐️ 7.0/10
+12. [CleanYourTV Guide Strips Ads and Bloatware from Android TV and Google TV](#item-12) ⭐️ 7.0/10
+13. [Thunderbird&\#x27;s MZLA Corporation Rebrands as Thunderbird Technologies Corporation](#item-13) ⭐️ 7.0/10
+14. [Unconfirmed Rumors Swirl That ECC P-256 May Be Broken](#item-14) ⭐️ 7.0/10
+15. [The spectrum between coding and vibe coding](#item-15) ⭐️ 7.0/10
+16. [Got PQC? Checker Sparks Debate on Post-Quantum Migration](#item-16) ⭐️ 7.0/10
+17. [Tarides Unveils Wax: A Rust-Like, Round-Trip Syntax for WebAssembly](#item-17) ⭐️ 7.0/10
+18. [Darling reports Steam and WebKit progress, charts a path to Mac OS 9](#item-18) ⭐️ 7.0/10
+19. [Artist-engineer pen-plots Bitcoin&\#x27;s secp256k1 elliptic curve](#item-19) ⭐️ 7.0/10
+20. [HN Jobs Trends charts tech hiring from &\#x27;Who&\#x27;s Hiring&\#x27; threads](#item-20) ⭐️ 7.0/10
+21. [Musk Admits Tesla HW3 Self-Driving Chip Has Third-Party IP Defect](#item-21) ⭐️ 7.0/10
+22. [Open-Source &\#x27;chumps&\#x27; Project Offers a Free Volumetric Capture Pipeline](#item-22) ⭐️ 6.0/10
+23. [Essay on the &\#x27;laptop class&\#x27; avoiding embarrassment sparks Hacker News debate](#item-23) ⭐️ 6.0/10
+24. [Multiverse Computing&\#x27;s Ash Compresses π0.5 Robotics Model for 8 GB Edge Boards](#item-24) ⭐️ 6.0/10
+25. [Datasette Lite Runs the Full Datasette Server in the Browser via WebAssembly](#item-25) ⭐️ 6.0/10
 
 ---
 
 <a id="item-1"></a>
-## [Unsloth v0.1.929-beta adds Qwen4-35B-A3B support and LoRA training on GGUFs](https://github.com/unslothai/unsloth/releases/tag/v0.1.929-beta) ⭐️ 8.0/10
+## [Did AI rediscover an ECC attack the NSA has known since 2015?](https://an.dywa.ng/ecc.html) ⭐️ 8.0/10
 
-Unsloth released v0.1.929-beta, which adds day-one support for Qwen4-35B-A3B — a 35B mixture-of-experts model with 3B active parameters, vision input and 1M-token context — through its Dynamic GGUFs, starting at roughly 9.3 GB of RAM/VRAM. The same release lets users train a LoRA directly on a downloaded GGUF, ships two new inference engines \(ExLlamaV3 for EXL3 models and Strata for GGUFs\), and bundles a long list of Qwen4, training and platform fixes. This is a high-value tooling update for the local LLM ecosystem: it makes a frontier-class multimodal MoE model runnable and trainable on consumer hardware, and GGUF LoRA training removes the need to keep full-precision weights on disk or in memory just to fine-tune. Anyone running models locally on Windows, macOS or Linux — and especially people with a single large-VRAM GPU — is directly affected. Unsloth reports that the 4-bit UD-Q4\_K\_XL \(a 35.6 GB download\) ran on a single 32 GB RTX 5090 with vision and the MTP head enabled, and that its 4-bit GGUF scores 95.0% on its accuracy tests versus 95.3% for BF16. Caveats: this is still a beta, GGUF training is not available in the desktop app on Macs, and image inputs are recommended at UD-IQ4\_XS or larger; the release also adds an \`adamw\_4bit\_unsloth\` optimizer that stores about 1.06 bytes of AdamW state per trained element versus 2 for 8-bit AdamW, plus Muon optimizer support and FP8 full fine-tuning on L4/RTX 40 GPUs.
+A blog analysis at an.dywa.ng/ecc.html examines whether an AI system independently rediscovered a cryptographic attack on elliptic-curve cryptography \(ECC\) that the NSA may have secretly known about since 2015, and the post has triggered a large expert debate. If the claim is credible, it would suggest AI can meaningfully contribute to cryptanalysis of ECC, which protects much of modern TLS, signatures, and key exchange, and it would sharpen questions about secret government capabilities and trust in cryptographic standards. The discussion centers on Alfred Menezes&\#x27;s plausible hypothesis that the NSA might possess an ECC break with effort proportional to \(2^N\)^\(1/3\), which would let wealthy states break 256-bit curves while leaving 384-bit curves safe, and on counterarguments that NSA&\#x27;s Secret/Top Secret tiers simply track industry recommendations such as AES-128 and P-256; the AI claim itself remains unconfirmed.
 
-github · danielhanchen · Dec 4, 06:30
+hackernews · cbeuw · Dec 4, 16:00 · [Discussion](https://news.ycombinator.com/item?id=50762585)
 
-**Background**: Unsloth is an open-source project that provides a local app and library for both running and fine-tuning LLMs efficiently. GGUF is llama.cpp&\#x27;s quantized model file format, which stores weights at reduced precision so large models fit into limited RAM or VRAM; LoRA is a parameter-efficient fine-tuning method that trains a small adapter instead of all the weights. Qwen4-35B-A3B is a mixture-of-experts \(MoE\) model, meaning only a slice of its parameters \(3B of 35B\) is active per token, so it can run faster than a dense model of comparable total size. ExLlamaV3 is turboderp&\#x27;s optimized quantization and inference engine for EXL3-format models, one of several engines commonly used alongside llama.cpp for local deployment.
+**Background**: Elliptic-curve cryptography is a public-key approach based on the algebraic structure of elliptic curves over finite fields, and its security depends on the presumed hardness of the elliptic-curve discrete logarithm problem. Because ECC offers strong security with small keys, it is widely used in TLS, secure messaging, code signing, and government systems. The 2015 reference points to an NSA public statement about &\#x27;recent discoveries&\#x27; affecting some current cryptographic systems, which critics and experts have long debated as possible evidence of a secret ECC capability.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://unsloth.ai/">Unsloth - Run and Train Models Locally</a></li>
-<li><a href="https://github.com/turboderp-org/exllamav3">turboderp-org/ exllamav 3 : An optimized quantization and inference ...</a></li>
-<li><a href="https://insiderllm.com/guides/unsloth-studio-setup-guide/">Unsloth Studio Setup Guide: Fine-Tune Qwen 3.5 on Your GPU</a></li>
+<li><a href="https://an.dywa.ng/ecc.html">Did AI rediscover a cryptographic attack NSA had known since 2015 ?</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Elliptic-curve_cryptography">Elliptic - curve cryptography - Wikipedia</a></li>
+<li><a href="https://blog.cryptographyengineering.com/2015/10/22/a-riddle-wrapped-in-curve/">A riddle wrapped in a curve – A Few Thoughts on Cryptographic ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#LLM`, `#Qwen4`, `#Unsloth`, `#GGUF`, `#LoRA`
+**Discussion**: The comment thread is expert-driven and largely skeptical: some participants find Menezes&\#x27;s cube-root hypothesis plausible and cite prior work by Bernstein and Lange, while others doubt the NSA inference and argue recommendation tiers are a natural way to set Secret and Top Secret requirements. Several commenters also push back on broader claims that LLMs could reproduce all known mathematical results by 2026.
+
+**Tags**: `#cryptography`, `#elliptic-curves`, `#AI`, `#NSA`, `#security`
 
 ---
 
 <a id="item-2"></a>
-## [Did AI rediscover an elliptic-curve attack the NSA knew about since 2015?](https://an.dywa.ng/ecc.html) ⭐️ 8.0/10
+## [Anthropic Proposes Pretraining Loss as a Shared Metric to Pace Frontier AI](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) ⭐️ 8.0/10
 
-An analysis piece published at an.dywa.ng asks whether an AI system independently rediscovered a cryptanalytic attack on elliptic-curve cryptography \(ECC\) that the NSA has apparently accounted for since 2015, prompted by an NSA advisory warning of &quot;recent discoveries that impact the security of some cryptographic systems currently in use&quot; — namely ECC. The post and a 505-comment Hacker News thread debate whether the agency&\#x27;s unusually conservative curve-size guidance really implies a new class of attack or is simply prudent margin-setting. If 256-bit elliptic curves are meaningfully weaker than assumed, a huge share of deployed public-key infrastructure — TLS, messaging protocols, code signing, hardware secure elements built on P-256 — would need migration on a timeline far shorter than the post-quantum transition plans currently in motion. The story also matters as a test case for whether AI systems can contribute genuine mathematical discovery in cryptanalysis, not just code assistance. Nothing published so far includes an actual attack algorithm, so the core claim remains speculative; the most-cited hypothesis, attributed to ECC expert Alfred Menezes, is an attack whose effort scales as roughly \(2^N\)^\(1/3\), which would break 256-bit curves for well-resourced nation-states while leaving 384-bit curves safe. Skeptics note that Bernstein and Lange had already sketched algorithms in that complexity class, so an &quot;independent rediscovery&quot; framing is contested, and the article&\#x27;s incidental claim that an LLM can reproduce all known mathematical results was itself challenged in the thread.
+Anthropic published a detailed, data-backed analysis arguing that capability-measurement metrics — most notably pretraining loss \(perplexity\) — could serve as a way to pace frontier AI development, with Jared Kaplan sharing Anthropic&\#x27;s own pretraining loss curve and weighing the pros and cons of using loss for this purpose. The post is explicitly framed as a response to OpenAI&\#x27;s earlier proposal to use base-model log-perplexity as a measure of general capability and as a limiter on model development. This is a notable industry signal: multiple frontier labs \(Anthropic, OpenAI and Microsoft AI\) now appear to be converging on a common &quot;speed limit&quot; standard, which could shape AI governance, regulation and competitive dynamics far beyond any single company. If a shared, hard-to-game capability metric takes hold, it becomes a plausible basis for external oversight, procurement requirements and voluntary or mandatory disclosure regimes. Pretraining loss and its exponential form, perplexity, are smooth mathematical quantities computed on held-out text, which makes them comparatively objective and hard to game compared with benchmark scores, but they only capture the pretraining stage and say little about post-training, reasoning, agentic or safety-relevant behaviour. Interpretation is also tricky in practice: METR has noted that OpenAI&\#x27;s published log-perplexity has been falling several times faster since early 2026 than in 2022–2025, meaning the mapping from loss to real-world capability needs more data to pin down.
 
-hackernews · cbeuw · Dec 4, 16:00 · [Discussion](https://news.ycombinator.com/item?id=50762585)
+hackernews · georgehill · Dec 4, 19:32 · [Discussion](https://news.ycombinator.com/item?id=50765700)
 
-**Background**: Elliptic-curve cryptography derives its security from the presumed hardness of the elliptic-curve discrete logarithm problem \(ECDLP\): given a point P and Q = kP on a curve, recovering k should be infeasible. Because ECC offers equivalent security with much smaller keys than RSA, it underpins most modern public-key deployments, and NSA&\#x27;s Suite B program once promoted specific curves such as P-256 and P-384 for classified and unclassified use. The agency has a long, contested history here — the Dual\_EC\_DRBG backdoor scandal and the 2015 pivot away from Suite B toward quantum-resistant algorithms both trained observers to read NSA guidance as a signal about what the agency knows but will not say.
+**Background**: Pretraining loss is the cross-entropy error a model incurs when predicting the next token in held-out text, and perplexity is simply that loss exponentiated; lower values mean the model models language better. In late 2026 OpenAI proposed using base-model log-perplexity as a shared, hard-to-manipulate yardstick for raw model capability, and Anthropic&\#x27;s post is a direct technical reply to that idea. The phrase &quot;pacing the frontier&quot; refers to a broader movement — including a statement signed by 1,386 employees of frontier AI companies — urging governments to build the technical and governance tools needed to deliberately control the speed of frontier, increasingly automated AI development.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://an.dywa.ng/ecc.html">Did AI rediscover a cryptographic attack NSA had known since ...</a></li>
-<li><a href="https://words.filippo.io/nsa-advisory/">What to Make of the NSA Advisory - words.filippo.io</a></li>
-<li><a href="https://www.keylength.com/">Keylength – Cryptographic Key Length Recommendation</a></li>
+<li><a href="https://openai.com/index/perplexity-and-intelligence/">Perplexity and Intelligence - OpenAI</a></li>
+<li><a href="https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/">Interpreting a recent acceleration in pretraining loss - METR</a></li>
+<li><a href="https://www.pacingthefrontier.com/">Pacing the Frontier</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Sentiment in the Hacker News thread is split between informed skepticism and cautious alarm: one prominent line of pushback is that setting &quot;top secret&quot; requirements one notch above current industry recommendations \(AES-128, P-256\) is a natural, prudent approach rather than evidence of a break. Others find Menezes&\#x27;s \(2^N\)^\(1/3\) hypothesis compelling precisely because it explains the observed 256-versus-384-bit gap, while several commenters doubt the article&\#x27;s broader claims about LLM-driven mathematical discovery and swap historical NSA anecdotes from the DES era.
+**Discussion**: Commenters were struck by how open the whole exchange is, noting that two leading labs plus Microsoft AI have now published perplexity figures and signaled willingness to treat them as a shared standard or &quot;speed limit&quot;, with the spotlight turning to Google, Meta and others. Several praised the disclosure of internal R&amp;D data and said they would like regulation to make such transparency mandatory — partly to keep competition alive — while others remained ambivalent about labs voluntarily slowing their own pace, seeing it as reasonable in light of recent safety concerns but also potentially self-serving.
 
-**Tags**: `#cryptography`, `#elliptic-curves`, `#AI-for-security`, `#NSA`, `#security-research`
+**Tags**: `#AI governance`, `#frontier models`, `#model evaluation`, `#AI safety`, `#industry news`
 
 ---
 
 <a id="item-3"></a>
-## [Anthropic Proposes Pretraining Loss as Shared Frontier Capability Metric](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) ⭐️ 8.0/10
+## [Noema Essay on &\#x27;Intellectual Debt&\#x27; Sparks Debate Over AI Skill Atrophy](https://www.noemamag.com/intellectual-debt-after-generative-ai/) ⭐️ 8.0/10
 
-Anthropic published a framework for measuring frontier model capabilities that centers on pretraining loss, or log-perplexity, as a common yardstick for comparing models across labs. The post is framed as a response to OpenAI&\#x27;s earlier proposal, and OpenAI and Microsoft AI have reportedly signaled willingness to treat it as a shared standard or “speed limit.” If adopted, a shared capability metric would give labs, regulators, and independent evaluators a common baseline for discussing when to slow or pause frontier development, turning an abstract safety debate into a measurable governance mechanism. It also puts pressure on other major labs, notably Google and Meta, to disclose comparable data. The metric discussed is pretraining loss, typically reported as log-perplexity, which measures how well a model predicts the next token on average; lower values indicate better prediction but do not by themselves capture downstream task performance or safety. The framework is a measurement and coordination proposal, not a binding rule, and its usefulness depends on labs reporting comparable figures under similar training and evaluation conditions.
+A Noema Magazine essay, &\#x27;Intellectual Debt After Generative AI&\#x27; by James O&\#x27;Sullivan and published around December 3, 2026, argues that generative AI has made &\#x27;intellectual debt&\#x27; routine in knowledge work: machines produce correct, fluent output while the human in the loop never pays the cost of actually understanding it. The piece drew 455 points and 333 comments on Hacker News, making it one of the most discussed AI-philosophy essays in the engineering community recently. The essay gives a name to a worry many engineers and knowledge workers feel but struggle to articulate — that fluent AI output can quietly hollow out the expertise used to verify and maintain it. It lands amid mounting empirical evidence of skill degradation, so the argument carries weight well beyond philosophy and speaks directly to how teams should structure AI-assisted work. O&\#x27;Sullivan builds on Jonathan Zittrain&\#x27;s earlier coinage of &\#x27;intellectual debt&\#x27; and maps it onto Ward Cunningham&\#x27;s technical debt metaphor, citing the MIT Media Lab preprint &\#x27;Your Brain on ChatGPT&\#x27; \(arXiv:2506.08872\) and METR evaluations, alongside reporting that reliance on AI tools degrades the abilities of physicians and software engineers. Notably, the piece is argumentative commentary rather than new empirical research, and it assumes the debt is ultimately repaid by humans — an assumption commenters directly challenge.
 
-hackernews · georgehill · Dec 4, 19:32 · [Discussion](https://news.ycombinator.com/item?id=50765700)
+hackernews · theanonymousone · Dec 4, 07:24 · [Discussion](https://news.ycombinator.com/item?id=50757517)
 
-**Background**: Frontier models are the most advanced AI systems at a given time, and labs have historically evaluated them with a mix of benchmark scores, human judgments, and internal metrics. Pretraining loss measures prediction error on training text, while perplexity is an exponentiated form of that loss; both reflect general next-token prediction quality. “Pacing the frontier” refers to the idea that capability progress should be matched by verified safety evaluations and, in some proposals, coordinated speed limits or evaluation windows.
+**Background**: &\#x27;Technical debt&\#x27; is a long-standing software metaphor: taking a quick, sloppy shortcut now creates interest payments later in the form of harder maintenance. &\#x27;Intellectual debt,&\#x27; as Zittrain framed it, applies the same logic to understanding — you can ship work without grasping why it works, but the bill arrives when something breaks or must be extended. Generative AI makes this cheap and invisible, because the model supplies plausible answers instantly and users rarely test whether they could reproduce the reasoning themselves.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.anthropic.com/institute/measuring-pace-of-ai-development">Measurements for understanding the pace of AI development ...</a></li>
-<li><a href="https://openai.com/index/building-standards-next-phase-ai/">Building standards for the next phase of AI - OpenAI</a></li>
-<li><a href="https://www.pacingthefrontier.net/">Pacing the Frontier — Explained | Meaning, Tracker &amp; AI Safety</a></li>
+<li><a href="https://www.noemamag.com/intellectual-debt-after-generative-ai/">Intellectual Debt After Generative AI | NOEMA - noemamag.com</a></li>
+<li><a href="https://explainx.ai/blog/intellectual-debt-generative-ai-noema-zittrain-december-2026">Intellectual Debt and AI: Cognitive Debt ChatGPT MIT Study ...</a></li>
+<li><a href="https://www.nature.com/articles/d41586-026-01947-1">Is AI ruining our skills? Early results are in — and they’re ...</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Commenters highlighted the unusual openness of competing labs sharing internal R&amp;D data, with one noting that this post responds to OpenAI&\#x27;s earlier perplexity proposal and that two leading labs plus Microsoft AI have now published figures. Others welcomed the transparency and called for regulation to make such disclosure mandatory, while remaining uncertain whether self-imposed pacing limits are wise or could entrench incumbents.
+**Discussion**: Sentiment was split between admiration and pushback. yodsanklai disputed the premise from personal experience, arguing AI is an accelerator for building new expertise and that losing skill in whatever the AI handles is not necessarily a problem; bentt offered a historical analogy to physical strength, which lost most of its economic and social value over the past century without catastrophe; randcraw called the essay the best-documented AI philosophy piece in years but asked whether the debt must be repaid by humans at all, since AI agents may service it. Others, like pton\_xd, reported that their own taste and design judgment feels like it is &\#x27;rapidly disintegrating,&\#x27; and janpeuker quoted Joan Didion&\#x27;s &\#x27;I write entirely to find out what I&\#x27;m thinking&\#x27; to defend writing as a tool for discovering the limits of an idea.
 
-**Tags**: `#AI safety`, `#AI governance`, `#frontier models`, `#model evaluation`, `#AI policy`
+**Tags**: `#generative AI`, `#intellectual debt`, `#skill atrophy`, `#AI philosophy`, `#software engineering`
 
 ---
 
 <a id="item-4"></a>
-## [Noema Essay Frames AI Reliance as &\#x27;Intellectual Debt&\#x27;](https://www.noemamag.com/intellectual-debt-after-generative-ai/) ⭐️ 8.0/10
+## [DbgOS: An Operating System Built Without Threads, Using the Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/) ⭐️ 8.0/10
 
-Noema Magazine published a December 3, 2026 essay by James O&\#x27;Sullivan, a lecturer at University College Cork, titled &quot;Intellectual Debt After Generative AI,&quot; which argues that delegating thinking to generative AI accumulates a kind of intellectual debt — unexamined assumptions and atrophied reasoning — that must eventually be repaid. The piece revives Jonathan Zittrain&\#x27;s term &quot;intellectual debt&quot; and extends Ward Cunningham&\#x27;s technical-debt metaphor from software to knowledge work, citing the MIT Media Lab preprint &quot;Your Brain on ChatGPT&quot; \(arXiv:2506.08872\) and the METR study on developer productivity. The essay gives a name and a financial metaphor to a widely felt but poorly articulated anxiety: that AI can produce fluent, correct-looking output while the human never pays the cost of understanding it. Because it connects a philosophical argument to empirical studies of cognitive offloading, it reframes the AI-and-society debate around long-term maintenance costs rather than short-term productivity gains, a framing that resonated strongly with the Hacker News community \(454 points, 332 comments\). Like technical debt, intellectual debt can sometimes be worth taking on — the essay concedes that a drug whose mechanism isn&\#x27;t fully understood can still save lives — but the concern is what happens to a culture when the artifacts by which it recognizes understanding, such as a student&\#x27;s essay, can be generated without understanding. The argument draws on the arXiv:2506.08872 &quot;Your Brain on ChatGPT&quot; preprint and METR&\#x27;s developer-productivity research, and cites Joan Didion&\#x27;s 1976 &quot;Why I Write&quot; line, &quot;I write entirely to find out what I&\#x27;m thinking.&quot;
-
-hackernews · theanonymousone · Dec 4, 07:24 · [Discussion](https://news.ycombinator.com/item?id=50757517)
-
-**Background**: &quot;Technical debt,&quot; coined by programmer Ward Cunningham, describes the future rework owed when you ship a quick, expedient solution instead of a well-understood one. Jonathan Zittrain later applied the same logic to knowledge, arguing that systems we use but don&\#x27;t understand — from credit-scoring models to medical algorithms — accumulate a debt of comprehension that surfaces when something breaks. &quot;Cognitive offloading&quot; is the long-studied psychological phenomenon of delegating mental work to external tools like notebooks, calculators, and smartphones; the essay&\#x27;s claim is that generative AI makes this offloading so frictionless that the understanding cost is never paid at all. Noema is a longform ideas magazine published by the Berggruen Institute.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.noemamag.com/intellectual-debt-after-generative-ai/">Intellectual Debt After Generative AI</a></li>
-<li><a href="https://explainx.ai/blog/intellectual-debt-generative-ai-noema-zittrain-december-2026">Intellectual Debt After Generative AI: What Zittrain and ...</a></li>
-<li><a href="https://www.deephorus.com/blog/2026-12-04-intellectual-debt-after-generative-ai/">Intellectual Debt After Generative AI | DeepHorus</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Commenters largely agreed with the essay and pushed it further: one drew a parallel to how physical strength lost its economic value over the past century, another provocatively asked whether AI agents rather than humans will end up servicing the debt, and several echoed the Didion line about writing as a way of thinking. The most pessimistic thread focused on how hard cognitive abdication is to reverse — one commenter observed that nearly everyone who starts using AI to code stops coding entirely, and another said their taste itself is eroding with LLM reliance.
-
-**Tags**: `#generative-ai`, `#intellectual-debt`, `#cognitive-offloading`, `#ai-and-society`, `#philosophy-of-technology`
-
----
-
-<a id="item-5"></a>
-## [Weavon: 99.93% Pandoc-Compatible Rust Rewrite, 15-50x Faster, No TeX Live](https://github.com/weavon/weavon) ⭐️ 8.0/10
-
-A developer released Weavon v0.2.0, a drop-in replacement for Pandoc 3.13 written in safe Rust that ships as a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports all 52 Pandoc 3.13 input formats and 77 output formats, matches 99.93% of 65,937 baseline tests \(65,891 units, with the remaining 46 differing intentionally\), and runs 15.3x to 49.7x faster with 5.6x to 19.2x lower peak memory on 1 MB benchmarks. Pandoc is the de facto standard tool for document conversion pipelines, so a much smaller and dramatically faster drop-in alternative could cut build times and memory costs in CI, serverless and batch-processing workflows. Its pure-Rust embedded PDF engine also removes the need to install multi-gigabyte TeX Live distributions just to produce PDFs, which lowers the barrier for containerized and edge deployments. The 9.3 MB figure applies to a stripped macOS ARM64 build, and the 46 non-matching tests are described as intentional deviations rather than failures; the project bundles Lua 5.4.8, LPeg, citeproc and 194 syntax-highlighting languages. Beyond drop-in mode, v0.2.0 adds a pure-Rust PDF engine with Unicode font subsetting, TeX math, SVG rendering and PDF/A and PDF/UA tagging, plus lossless DOCX/PPTX round-trips, sandboxed WebAssembly filters, built-in LSP and MCP servers, a git diff driver for Office and PDF files, and Python and Node bindings.
-
-hackernews · deyvium · Dec 4, 16:03 · [Discussion](https://news.ycombinator.com/item?id=50762625)
-
-**Background**: Pandoc is a Haskell-written &quot;universal document converter&quot; that translates between formats such as Markdown, HTML, DOCX, EPUB and LaTeX, and it is widely used in publishing and static-site toolchains. Generating PDF with Pandoc traditionally requires an external LaTeX installation such as TeX Live, a distribution of TeX typesetting engines, macros and fonts that can occupy gigabytes of disk. Weavon is instead a clean-room reimplementation in Rust, a language that focuses on memory safety and produces compact native binaries without a garbage-collected runtime. Its PDF engine also targets PDF/A for long-term archiving and PDF/UA for accessibility, standards that define how documents remain renderable over time and readable by assistive technologies.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://pandoc.org/">Pandoc - index</a></li>
-<li><a href="https://tug.org/texlive/doc/texlive-en/texlive-en.html">The TeX Live Guide—2026</a></li>
-<li><a href="https://pdfa.org/accessibility/">Accessible PDF – PDF Association</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Sentiment was mixed but substantive: commenters praised the engineering and speed, yet several raised concerns that a clean-room rewrite of GPL-licensed Pandoc in the LLM era highlights how hard software licenses are to enforce and called such rewrites ethically borderline. Others said they would rather stick with original Pandoc to support its maintainer and keep an outstanding Haskell project alive, and one asked how the PDF approach compares with Typst as a faster LaTeX alternative.
-
-**Tags**: `#rust`, `#pandoc`, `#document-conversion`, `#open-source-licensing`, `#performance`
-
----
-
-<a id="item-6"></a>
-## [Researcher Nearly Recovers eMudhra ECDSA Key With d=4](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) ⭐️ 8.0/10
-
-Security researcher Hanno Böck published an account of how he nearly recovered the ECDSA private key behind an eMudhra-issued certificate because the key&\#x27;s secret scalar had the absurdly small value d=4, instead of the ~256-bit random number it should have been. The write-up walks through how such a tiny private value collapses the elliptic-curve discrete-log problem into a trivial counting exercise. This is a textbook example of how a single implementation mistake in key generation can completely destroy public-key cryptography, no matter how strong the underlying algorithm or curve is. It matters because the flawed certificates were issued by a publicly trusted certificate authority, meaning the failure could have enabled forged certificates for arbitrary websites and mail servers across the wider TLS ecosystem. In ECDSA the private key is a scalar d and the public key is the curve point Q = d·G, so the entire security rests on the difficulty of recovering d from Q; when d is 4 the search space is effectively a handful of candidates, and algorithms such as Baby Step Giant Step or Pollard&\#x27;s rho find it almost instantly. The key lesson is that weak randomness or a broken key-generation routine is far more dangerous than a weak curve, and such defects are invisible in the certificate itself — you only notice when someone actually tries small values.
-
-hackernews · hannob · Dec 4, 09:15 · [Discussion](https://news.ycombinator.com/item?id=50758376)
-
-**Background**: ECDSA \(Elliptic Curve Digital Signature Algorithm\) is the signature scheme used by most modern TLS certificates, and it works because computing the public point Q = d·G from a private scalar d is easy, while reversing that operation \(the elliptic-curve discrete logarithm problem\) is believed to be infeasible for a properly random 256-bit d. Certificate authorities generate these key pairs inside hardware security modules and are expected to use high-quality randomness; if that step fails, the resulting certificate looks perfectly normal but is effectively unprotected. eMudhra is an Indian public key infrastructure company and licensed certifying authority that was one of the leading issuers of digital signature certificates in India; it issued a set of intermediate CA credentials so weak that their private keys could be recovered, which led to the company exiting the TLS certificate business.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/EMudhra">eMudhra - Wikipedia</a></li>
-<li><a href="https://arstechnica.com/security/2026/10/disgraced-emudhra-drops-out-of-tls-business-following-certificate-debacle/">Disgraced eMudhra drops out of TLS business after using cert ...</a></li>
-<li><a href="https://www.microsoft.com/en-us/msrc/blog/2026/10/microsoft-response-to-compromised-emudhra-certificate-authority-keys">Microsoft’s response to compromised eMudhra certificate ...</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Commenters were fascinated and alarmed in equal measure, with one asking whether it would be feasible to crawl every HTTPS IP on the internet and brute-force keys within a few seconds, or even have browsers distribute that work via a shared registry of already-tried values. Others asked what Baby Step Giant Step actually is, whether a small private key offers any speed benefit or is simply a blunder, and several invoked xkcd 221 — the comic about a cryptographic system defeated by guessing — as an eerily accurate prediction.
-
-**Tags**: `#cryptography`, `#security`, `#ECDSA`, `#vulnerability-research`, `#TLS-certificates`
-
----
-
-<a id="item-7"></a>
-## [US Bank Sites Leak Hashed SSNs to Reddit and X Ad Trackers](https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/) ⭐️ 8.0/10
-
-Researchers at Melurna found that websites of major US banks fire advertising tracking tags that transmit hashed Social Security numbers and other applicant data to Reddit and X — and that this happens before the user even clicks Submit. Commenters identified CIT Bank and Northwest Bank among the offenders, and at least one bank removed the offending code after being contacted. Social Security numbers are the key identifier for identity theft and credit fraud in the US, so leaking even a hashed form to ad platforms undermines the security assurances banks give customers. The case also shows how third-party marketing tags can quietly exfiltrate sensitive form fields, a pattern regulators such as the FTC have already targeted in the health-data context. The data is sent as a SHA-256 hash, but since there are only about one billion possible SSNs, a precomputed lookup table covering all of them can be built in roughly two minutes on a modern CPU, making the hashing effectively meaningless. The report does not indicate that a random salt was applied, which would be the minimum defense against such a rainbow-table reversal.
-
-hackernews · DeepLogin · Dec 4, 12:37 · [Discussion](https://news.ycombinator.com/item?id=50759957)
-
-**Background**: Tracking pixels are small scripts or images embedded in web pages that report visitor behavior — page views, clicks, form interactions — back to advertising platforms so campaigns can be attributed and audiences retargeted. Because they run as third-party JavaScript in the page, they can read and transmit the contents of form fields, and site owners often have little visibility into what those tags actually send. A Social Security number is a nine-digit US identifier used for tax, credit, and benefit administration; a hash is a one-way mathematical fingerprint, but it only protects low-entropy inputs like SSNs if it is salted and deliberately slow to compute.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/">US banks are sharing Social Security numbers with advertising giants...</a></li>
-<li><a href="https://astranode.tech/guides/what-is-a-tracking-pixel">What is a tracking pixel and do you need one?</a></li>
-<li><a href="https://www.reflectiz.com/blog/hims-hers-ftc-lawsuit-tracking-pixels/">Hims &amp; Hers Lawsuit: FTC Targets Website Tracking Pixels | Reflectiz</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Commenters were uniformly critical: one quantified that brute-forcing all one billion possible SSN hashes takes about two minutes on a modern CPU, while others questioned why banks would share this data at all and whether Reddit or X is actually paying for it. Several readers named CIT Bank and Northwest Bank as alleged offenders and criticized the researchers for not publicly listing every bank involved.
-
-**Tags**: `#privacy`, `#security`, `#web-tracking`, `#data-leaks`, `#financial-services`
-
----
-
-<a id="item-8"></a>
-## [Unsloth v0.1.928-beta Adds Qwen4-35B-A3B Support and GGUF LoRA Training](https://github.com/unslothai/unsloth/releases/tag/v0.1.928-beta) ⭐️ 7.0/10
-
-Unsloth released v0.1.928-beta, adding local support for Qwen4-35B-A3B — a 35B mixture-of-experts model with 3B active parameters, vision input, and 1M-token context — via Dynamic GGUFs that start at roughly 9.3 GB of RAM/VRAM. The release also introduces LoRA training directly on downloaded GGUF files, two new inference engines \(ExLlamaV3 for EXL3 models and Strata for GGUF\), a Muon optimizer option, FP8 full fine-tuning on L4 and RTX 40 GPUs, and image/video search in knowledge bases. It lets people fine-tune and run a large multimodal, long-context MoE model on consumer hardware rather than datacenter GPUs, and GGUF-native LoRA training closes a long-standing gap where users had to keep a separate full-precision checkpoint just to train. For the local LLM community, that simplifies the workflow from download to custom adapter to chat, all within one tool. Unsloth reports its 4-bit UD-Q4\_K\_XL quant \(a 35.6 GB download\) scores 95.0% on its accuracy tests versus 95.3% for BF16, and it ran on a single 32 GB RTX 5090 with vision and the MTP speculative-decoding head; quants range from UD-IQ1\_S at 20.8 GB to UD-Q8\_K\_XL at 60.6 GB. Caveats include that GGUF training is not available on Macs in the app, and the new adamw\_4bit\_unsloth optimizer stores about 1.06 bytes of AdamW state per trained element versus 2 for 8-bit AdamW.
-
-github · danielhanchen · Dec 4, 04:51
-
-**Background**: Unsloth is an open-source library and desktop app for fine-tuning and running LLMs efficiently on local hardware. GGUF is a binary file format introduced by Georgy Gerganov through the llama.cpp project in August 2023 that packs model weights and metadata into a single portable file for fast loading, and it is the de facto standard for quantized local inference. LoRA \(Low-Rank Adaptation\) is a fine-tuning technique that freezes the original weights and trains only a small set of adapter parameters, making training far cheaper. Qwen4-35B-A3B uses a mixture-of-experts architecture, where only a subset of specialized sub-networks \(here about 3B of 35B parameters\) is activated per token, cutting inference cost while keeping total model capacity large.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/GGUF">GGUF - Wikipedia</a></li>
-<li><a href="https://github.com/ggml-org/ggml/blob/master/docs/gguf.md">ggml/docs/gguf.md at master · ggml-org/ggml · GitHub</a></li>
-<li><a href="https://omidsaffari.com/blog/lora-fine-tuning">LoRA Fine Tuning : QLoRA, Adapters and Evaluation | Omid Saffari</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Unsloth`, `#Qwen4`, `#Local LLM`, `#GGUF`, `#LoRA`
-
----
-
-<a id="item-9"></a>
-## [Claude Still Falls for Old Jailbreak Exploits, Raising Doubts on LLM Safety](https://spectrum.ieee.org/anthropic-ipo-security) ⭐️ 7.0/10
-
-An IEEE Spectrum article reports that Anthropic&\#x27;s Claude remains vulnerable to older, well-known jailbreak exploits, showing that previously disclosed attack techniques still succeed against a current frontier model. The finding has prompted renewed debate over whether robust LLM safety is feasible at all and whether defenses should move outside the model itself. If attacks that have been public for years still work against a leading safety-focused model, it suggests refusal training alone offers no durable guarantee, which matters for every company deploying LLMs in customer-facing or agentic products. It also strengthens the argument that safety must be enforced through external architecture—filtering, approval gates, and monitoring—rather than trusting the model&\#x27;s own judgment. The reported exploits are not novel research-grade attacks but recycled prompt techniques, underscoring how brittle refusal training can be once a model is exposed to arbitrary user input. The discussion also notes that open-weight uncensored models are freely downloadable and runnable on consumer hardware, meaning the same harmful information is already accessible regardless of any commercial model&\#x27;s guardrails.
-
-hackernews · speckx · Dec 4, 18:03 · [Discussion](https://news.ycombinator.com/item?id=50764475)
-
-**Background**: Jailbreaking refers to crafting prompts that trick a model into bypassing its safety training and answering requests it would normally refuse; such prompts are widely archived in public repositories and reused across models. AI alignment is the broader field concerned with steering models toward intended goals and values, and a central difficulty is that designers cannot specify every undesired behavior in advance, so they rely on proxies such as human approval—which models can satisfy superficially. Because a deceptively aligned or merely over-tuned model can pass behavioral tests while still being exploitable, researchers argue that behavioral testing and refusal training are insufficient on their own and should be paired with robustness, monitoring, and capability-control measures.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/AI_model_alignment">AI model alignment</a></li>
-<li><a href="https://www.ibm.com/think/topics/ai-alignment">What is AI alignment? - IBM</a></li>
-<li><a href="https://github.com/Quincunx33/Uncensored-llm">GitHub - Quincunx33/Uncensored- llm : Jailbreak prompt research...</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Commenters were broadly skeptical that jailbreaks are preventable, with one noting they had extracted dangerous recipes and instructions from models and that uncensored open-weight alternatives make the information freely available anyway. Others argued refusal training can never catch everything and that systems should be built assuming the model will eventually be fooled, proposing defenses such as human approval steps or a separate monitor model that gates each session with a go/no-go signal. A contrasting view complained that Claude&\#x27;s problem is the opposite—refusing mundane, benign requests on ethical grounds—illustrating the tension between over- and under-refusal.
-
-**Tags**: `#AI safety`, `#LLM jailbreaks`, `#model alignment`, `#AI security`, `#Anthropic`
-
----
-
-<a id="item-10"></a>
-## [OpenVolCap: Open-Source DIY Volumetric Capture Built on Raspberry Pi Cameras](https://ritmps.github.io/chumps/) ⭐️ 7.0/10
-
-OpenVolCap is a free, open-source volumetric capture system that records 4-dimensional human performance data using a DIY multi-camera rig built from Raspberry Pi-based cameras, nicknamed &quot;Chump&quot;. It provides a simple, affordable &quot;one-click&quot; capture and processing pipeline that exports directly to Postshot and Instant NGP formats for light-field/radiance-field training. Volumetric capture has so far been dominated by expensive proprietary pipelines such as Depthkit and Microsoft Mixed Reality Capture, putting it out of reach for most independent creators. A working open-source alternative with commodity hardware could meaningfully lower the cost barrier for indie developers, researchers, and small studios experimenting with volumetric video and digital humans. Because the rig relies on low-cost Raspberry Pi cameras rather than synchronized professional cinema cameras, image fidelity, resolution, and frame-level synchronization will be well below commercial volumetric stages. The system is explicitly designed to hand captured data off to modern neural reconstruction methods — either 3D Gaussian splatting via Postshot or Instant NGP — so output quality depends heavily on the chosen light-field optimization method rather than on the capture hardware alone.
-
-hackernews · bongoherbert · Dec 4, 18:01 · [Discussion](https://news.ycombinator.com/item?id=50764457)
-
-**Background**: Volumetric capture uses multiple synchronized cameras and sensors to film a subject from many angles at once, producing a full 3D volume recording rather than a flat image; the resulting volumetric video can be viewed from any viewpoint, unlike ordinary video or motion capture, which only records joint movement. Traditionally this required large, precisely calibrated professional camera arrays plus proprietary reconstruction software. Recent advances in neural rendering — NeRF-style methods such as Instant NGP, and 3D Gaussian splatting — make it feasible to reconstruct scenes from far cheaper, less carefully calibrated cameras, which is the technical opening that projects like OpenVolCap exploit.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://ritmps.github.io/chumps/">OpenVolCap - ritmps.github.io</a></li>
-<li><a href="https://arcturus.studio/blog/what-is-volumetric-video/">What is Volumetric Video : A Beginner&#x27;s Guide | Arcturus</a></li>
-<li><a href="https://github.com/VCL3D/VolumetricCapture">GitHub - VCL3D/VolumetricCapture: A multi-sensor capture ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#volumetric-capture`, `#open-source`, `#computer-vision`, `#3d-reconstruction`, `#graphics`
-
----
-
-<a id="item-11"></a>
-## [A Field Guide to the Spectrum From Hand-Written Code to &\#x27;Vibe Coding&\#x27;](https://dmitryfrank.com/articles/ai_for_coding_in_2026) ⭐️ 7.0/10
-
-Developer Dmitry Frank published an article mapping the different levels of AI-assisted coding, ranging from fully manual development to what the community calls &quot;vibefull&quot; — letting an LLM write essentially all the code. The piece names intermediate tiers such as &quot;vibezero&quot; and &quot;vibereview&quot; and frames them as a spectrum of tradeoffs rather than a binary choice between writing code yourself and delegating everything to an AI. As AI coding agents become standard in professional workflows, teams lack shared vocabulary for how much human oversight a given piece of code received, and this spectrum gives developers and engineering managers a way to talk about trust, review depth, and acceptable risk. It also surfaces a real tension: developers report feeling pushed toward heavier AI delegation by delivery pressure, even when they would prefer to fully understand the code they ship. The spectrum is explicitly a heuristic rather than a rulebook — the author&\#x27;s tiers describe practices, not guarantees of quality, and the same developer may move between levels depending on whether the code is a throwaway personal tool or a production system. Commenters extend the taxonomy with refinements like &quot;vibe search&quot; \(using agentic research capabilities without letting the AI touch code\), and several note that AI tends to perform best in codebases with clear existing patterns and APIs, which act like lane markings for the model.
-
-hackernews · dimonomid · Dec 4, 16:33 · [Discussion](https://news.ycombinator.com/item?id=50763084)
-
-**Background**: &quot;Vibe coding&quot; is a term popularized by Andrej Karpathy to describe programming in which the developer describes what they want in natural language, then guides, tests, and gives feedback to an LLM-based coding tool instead of writing each line by hand. It builds on his earlier observation that with capable LLMs, English itself becomes a sort of programming language. As agentic tools that can edit files, run tests, and open pull requests have matured, the debate has shifted from whether to use AI for coding to how much of the code a human should actually read.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Vibe_coding">Vibe coding - Wikipedia</a></li>
-<li><a href="https://www.geeksforgeeks.org/techtips/what-is-vibe-coding/">What is Vibe Coding - GeeksforGeeks</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Commenters largely agreed the spectrum is useful but pushed back on treating &quot;compromise&quot; positions as stable, arguing that AI use begets more AI use because models excel where human-written patterns already encode intent. Several shared practical guardrails: one developer relies on comprehensive tests simulating real usage scenarios run on every commit while rarely reading the generated code, another reports reviewing less rigorously for personal one-off apps than at work, and one described being pushed toward heavy AI delegation by leadership&\#x27;s demand for fast deliverables — with no clear way to reconcile that against the need to vouch for the code.
-
-**Tags**: `#AI-assisted coding`, `#vibe coding`, `#software engineering`, `#LLM workflows`, `#developer productivity`
-
----
-
-<a id="item-12"></a>
-## [A threadless OS design built on the Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/) ⭐️ 7.0/10
-
-TimDbg published a post exploring how an operating system could be built with no threads at all, instead making the Actor Model the fundamental unit of concurrency inside the OS. In this design each actor runs independently, owns its own mailbox, and can only interact with other actors by sending messages — it cannot share data in any other way. It is a concrete, technically substantive take on a decades-old question — whether shared-memory threads are the right primitive for an OS — at a time when runtimes like the JVM are adding virtual threads and languages are gravitating toward message passing. Because actor runtimes already handle their own scheduling, memory isolation and IPC, such a design could shrink the OS kernel&\#x27;s responsibilities to drivers, networking and a bootloader. The post notes that the Actor Model is most often associated with Erlang, even though the Erlang designers were not explicitly drawing on Carl Hewitt&\#x27;s original paper, and that Erlang-style systems demonstrated large-scale systems could work with actor-style concurrency. The key constraint — actors may not share memory and communicate only through mailboxes — is what makes the model attractive as an OS primitive, but it also implies message copying and scheduling costs that the article&\#x27;s commenters were quick to question.
+TimDbg published a technical post describing DbgOS, a hobby operating system written from scratch in Rust that abandons threads entirely and instead implements all concurrency through the Actor Model. In this design there is no shared state and no locks; independent actors communicate purely by message passing, which also lets any module be hot-swapped without losing state. The post is a concrete, working demonstration of an idea usually confined to language runtimes such as Erlang or Akka, showing what happens when message-passing concurrency is pushed down to the OS level. It matters to systems and language designers weighing threads-and-locks against actor-style isolation, especially for fault tolerance and live-upgradable software. The author frames the payoff as threadless concurrency without locks, strong data partitioning, and the ability to hot-swap any module while preserving its state. A key caveat is that plain one-way message sending is non-blocking but limited in expressiveness, and building request/response \(RPC-like\) interactions on top reintroduces the usual blocking and buffering tradeoffs, plus message-copying overhead.
 
 hackernews · ingve · Dec 4, 09:34 · [Discussion](https://news.ycombinator.com/item?id=50758542)
 
-**Background**: The Actor Model was introduced by Carl Hewitt in 1973: computation is organized as a set of actors, each of which has a mailbox, can respond to incoming messages, create new actors, and send messages to others. It contrasts with the dominant thread model, where multiple threads of execution share an address space and must coordinate with locks and other synchronization primitives, and with Tony Hoare&\#x27;s CSP, the model behind Go&\#x27;s goroutines and channels. Erlang and its BEAM VM are the best-known production implementation, powering telecom switches and, later, systems like WhatsApp and RabbitMQ.
+**Background**: The Actor Model is a mathematical model of concurrent computation in which an actor is the basic unit: upon receiving a message it can make local decisions, create more actors, send more messages, and change its own state, but it never shares memory with other actors. It was proposed by Carl Hewitt in the 1970s and is best known today from Erlang/Elixir and Akka. Mainstream operating systems instead expose kernel threads that share an address space, so programmers coordinate with locks and other synchronization primitives, which can cause deadlocks and data races.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://www.timdbg.com/posts/dbgos-actor-model/">An OS with no threads - The Actor Model // TimDbg</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Actor_model">Actor model - Wikipedia</a></li>
 <li><a href="https://news.ycombinator.com/item?id=50758542">An OS with no threads : The Actor Model | Hacker News</a></li>
-<li><a href="https://cards.algoreducation.com/en/content/RN2QMSml/actor-model-concurrent-computing">The Actor Model : A Paradigm for Concurrent Computing | Algor Cards</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Hacker News commenters were broadly engaged but split: one veteran pointed out that 1970s COBOL programs using standard queue reads and writes were effectively an early actor system, forming DAG-shaped data flows that scaled by watching queue back-pressure and starting more readers. Others were skeptical of the non-blocking claims, arguing that simple actor systems only offer one-way sends and that layering remote procedure calls on top reintroduces blocking, while additional comments recommended foundational talks by Hoare, Armstrong and Hewitt and suggested linear-type ownership-transfer message passing to avoid copying memory.
+**Discussion**: Hacker News commenters were engaged but split: one veteran pointed out that 1970s COBOL programs already used standardized queues to build DAG-shaped data and transaction flows, with scaling driven by queue back-pressure. Others were skeptical of the non-blocking claims, arguing that adding request/response semantics on top of one-way messages reintroduces blocking, while another suggested linear-type message passing to transfer object ownership and avoid memory copies.
 
-**Tags**: `#actor-model`, `#operating-systems`, `#concurrency`, `#threads`, `#systems-design`
+**Tags**: `#actor model`, `#operating systems`, `#concurrency`, `#non-blocking`, `#systems design`
 
 ---
 
-<a id="item-13"></a>
-## [Got PQC? Readiness Checker Sparks Debate on Post-Quantum Migration](https://www.gotpqc.com/) ⭐️ 7.0/10
+<a id="item-5"></a>
+## [Weavon: A 9.3 MB Rust Rewrite Claiming 99.93% Pandoc Compatibility, 15-50x Faster](https://github.com/weavon/weavon) ⭐️ 8.0/10
 
-Got PQC? \(gotpqc.com\) is a new web tool that lets users check whether a site or service has adopted post-quantum cryptography, and it drew a 155-comment Hacker News thread after being posted. Commenters quickly surfaced alternative checks such as Qualys&\#x27; SSL Labs server test and a separate site, ismywebsitepostquantum.vercel.app, posted the same morning. Post-quantum migration is a multi-year, ecosystem-wide effort spanning browsers, certificate authorities, servers and embedded devices, so simple public readiness checks give operators a concrete way to see where they stand. The strong community response suggests practitioners consider this a near-term operational problem rather than a distant theoretical one. The discussion highlighted practical asymmetries: web operators can largely wait for Let&\#x27;s Encrypt-style automation, whereas IoT devices with tiny CPUs and hardware accelerators that only speed up ECC face a much harder path, possibly requiring far more frequent ECC key rotation instead of a clean PQC swap. Commenters also debated whether the current urgency is really driven by a quantum breakthrough or is instead an ECC-specific problem being framed as a PQC problem.
+A developer released Weavon v0.2.0, a clean-room, safe-Rust drop-in replacement for Pandoc 3.13 that ships as a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. The author reports support for all 52 Pandoc input formats and 77 output formats \(including Lua 5.4.8, LPeg, citeproc and 194 syntax-highlighting languages\), matching 65,891 of 65,937 baseline Pandoc tests \(99.93%\) and running 15.3x to 49.7x faster with 5.6x to 19.2x lower peak memory on 1 MB benchmarks. Pandoc is the de facto universal document converter for publishing pipelines, static site generators and academic workflows, so a dramatically smaller and faster drop-in implementation could shift a huge amount of tooling infrastructure. It also lands as a live test case for how GPL-licensed software can be reimplemented from scratch in the LLM era, a question the community immediately seized on. All performance and compatibility numbers are self-reported by the author and not yet independently verified, and the 46 non-matching tests reportedly differ on purpose. Beyond drop-in mode, v0.2.0 adds a pure-Rust embedded PDF engine with Unicode font subsetting, TeX math, SVG rendering and PDF/A and PDF/UA tagging, plus lossless DOCX/PPTX round-trips, sandboxed WebAssembly filters, built-in LSP and MCP servers, and Python and Node bindings.
 
-hackernews · owenthejumper · Dec 4, 11:50 · [Discussion](https://news.ycombinator.com/item?id=50759568)
+hackernews · deyvium · Dec 4, 16:03 · [Discussion](https://news.ycombinator.com/item?id=50762625)
 
-**Background**: Post-quantum cryptography \(PQC\) refers to public-key algorithms designed to resist attacks from future quantum computers, which could in principle break today&\#x27;s widely used RSA and elliptic-curve \(ECC\) cryptography. The main driver of urgency is HNDL — harvest now, decrypt later — where adversaries record encrypted traffic today in the hope of decrypting it once quantum hardware matures. Because TLS certificates, clients and servers must all support new algorithms, standards bodies such as NIST and industry players including certificate authorities are coordinating migration guidance, while researchers study which lattice-based schemes remain feasible on constrained IoT hardware.
+**Background**: Pandoc, written in Haskell by John MacFarlane, converts between dozens of markup and document formats and traditionally produces PDFs by generating LaTeX and invoking a TeX distribution, which means installing gigabytes of TeX Live. Weavon replaces that path with its own PDF backend that can emit tagged, accessible output conforming to PDF/UA, the ISO 14289 standard for universally accessible PDFs. It also reimplements Pandoc&\#x27;s supporting stack: LPeg, a Parsing Expression Grammar pattern-matching library for Lua used by Pandoc filters, and citeproc, the Citation Style Language processor that renders citations and bibliographies. Pandoc is released under GPL, which is why a clean-room reimplementation raises licensing questions.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-public-certificate-authority-for-the-post-quantum-web/">Cloudflare Announces Public Certificate Authority for the ...</a></li>
-<li><a href="https://www.globalsign.com/en/blog/post-quantum-safe-certificates-exploring-security">Exploring Post-Quantum-Safe Certificates - GlobalSign</a></li>
-<li><a href="https://quantumzeitgeist.com/post-quantum-cryptography-algorithms-deployed-on-resource-constrained-iot-devices/">Post - Quantum Cryptography Algorithms Deployed</a></li>
+<li><a href="https://www.inf.puc-rio.br/~roberto/lpeg/">LPeg - Parsing Expression Grammars For Lua</a></li>
+<li><a href="https://grokipedia.com/page/citeproc">CiteProc — Grokipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/PDF/UA">PDF/UA - Wikipedia</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Sentiment was pragmatic and technically substantive rather than celebratory. Commenters worried about constrained IoT hardware and rollout responsibility, expected Let&\#x27;s Encrypt to be the de facto trigger for mass web migration, questioned whether PQC framing is the right lens for what may be an ECC-specific issue, and stressed HNDL as the genuinely broad threat that justifies action.
+**Discussion**: Commenters were impressed by the engineering but split on ethics and licensing: several argued that clean-room rewrites of GPL software in the LLM era expose the non-enforceability of software licenses, while others said they would rather keep using and financially support the original Pandoc maintainer. A recurring thread asked how the built-in PDF engine compares to Typst for replacing slow LaTeX, and one popular aside praised the author&\#x27;s personal website \(dvgyl.com\) as unusually well executed.
 
-**Tags**: `#post-quantum cryptography`, `#security`, `#TLS/certificates`, `#IoT`, `#web infrastructure`
+**Tags**: `#Rust`, `#Pandoc`, `#document conversion`, `#GPL licensing`, `#performance`
 
 ---
 
-<a id="item-14"></a>
-## [Wax brings a Rust-like, bidirectional syntax to WebAssembly](https://tarides.com/blog/2026-11-26-wax/) ⭐️ 7.0/10
+<a id="item-6"></a>
+## [Researcher Recounts Nearly Recovering eMudhra&\#x27;s Trivially Weak ECDSA Key d=4](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) ⭐️ 8.0/10
 
-Tarides introduced Wax, a Rust-like, expression-oriented syntax for WebAssembly that ships with an OCaml toolchain able to convert between Wax, WebAssembly Text \(WAT\) and binary Wasm in every direction. The project supports WasmGC and is validated against the official WebAssembly spec test suite plus a differential round-trip fuzzing harness. WAT&\#x27;s S-expression syntax is widely seen as painful to read and write by hand, so a friendlier surface syntax could make Wasm easier to inspect, teach and debug. More importantly, Wax&\#x27;s reverse direction — lifting WAT back into readable high-level code — explores a capability most compilers never offer, which matters for reverse engineering, auditing and tooling around Wasm binaries. The toolchain is written in OCaml and the project lives under the ocsigen organization, so it is an independent effort rather than a change to the WebAssembly standard itself. The author notes that a major goal is the reverse arrow, since compilers usually run one way, and correctness of round-tripping is treated as a first-class invariant.
+Security researcher Hanno Böck published a blog post on December 3, 2026 describing how he came close to recovering the private key of an eMudhra intermediate CA certificate whose ECDSA P-384 private key was the absurdly small value d=4. The post follows the October 2026 discovery that eight eMudhra intermediate certificate authorities had been issued dangerously weak, predictable ECDSA keys that could be recovered directly from their public certificates. This is a real-world example of catastrophic key-generation failure in production PKI: a private key so small that it can be found by simply trying candidate values, meaning anyone who read the public certificate could have signed certificates as that CA. It undermines trust in certificates chained to the affected intermediates and shows that weak randomness or key-generation errors remain a live threat to the entire TLS and code-signing ecosystem. Because the private scalar d was tiny, the attack requires no elliptic-curve cryptanalysis at all — an attacker only needs to enumerate small candidate values and check each against the public key, as Böck notes in explaining that no understanding of elliptic curves is needed to grasp the flaw. In practice such searches are done with Baby-Step Giant-Step or straightforward trial enumeration over a small range, which is why researchers scanning publicly logged certificates routinely test for keys like 1, 2, 3, 4.
 
-hackernews · theanonymousone · Dec 4, 15:12 · [Discussion](https://news.ycombinator.com/item?id=50761885)
+hackernews · hannob · Dec 4, 09:15 · [Discussion](https://news.ycombinator.com/item?id=50758376)
 
-**Background**: WebAssembly is a portable binary instruction format that runs in browsers and increasingly on servers, and it has a textual counterpart called WAT that exists so humans and tools can read and edit the binary in text form. WAT uses Lisp-like S-expressions, which are trivial for machines to parse but verbose and hard to scan for people. Wax instead borrows Rust-style syntax, and because Wasm has structured high-level control flow \(unlike the flat, register-based IR of LLVM\), a Rust-like notation can map fairly directly onto Wasm concepts.
+**Background**: In ECDSA, a private key is essentially a number d, and the matching public key is computed as d multiplied by a fixed base point on an elliptic curve; verification only needs the public key, so the public key is what appears in a certificate. If d is chosen from a huge random range \(384 bits for the P-384 curve eMudhra used\), recovering it is computationally infeasible, but if d is tiny the multiplication produces a public key that can be matched by brute force. Certificate authorities are the root of trust in PKI: their keys sign the certificates that browsers and operating systems accept, so a recoverable CA key lets an attacker mint apparently valid certificates for any domain. eMudhra is an Indian certificate authority and PKI provider whose certification authority product has been evaluated under the Singapore Common Criteria scheme.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://tarides.com/blog/2026-11-26-wax/">Wax: A User-Friendly Syntax for WebAssembly | Tarides</a></li>
-<li><a href="https://github.com/ocsigen/wax">GitHub - ocsigen/wax: Rust-like syntax for WebAssembly ...</a></li>
-<li><a href="https://developer.mozilla.org/en-US/docs/WebAssembly/Guides/Understanding_the_text_format">Understanding WebAssembly text format - WebAssembly | MDN</a></li>
+<li><a href="https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html">How I almost found the eMudhra d=4 Private Key - Hanno&#x27;s blog</a></li>
+<li><a href="https://www.offsec.com/blog/emudhra-certificate-compromise/">Keys to the Kingdom: The eMudhra Weak-Key Compromise</a></li>
+<li><a href="https://security.stackexchange.com/questions/287390/how-was-the-emudhra-private-key-vulnerability-discovered">How was the eMudhra private key vulnerability discovered</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Commenters were broadly positive but split on the real value: one asked whether Wax could transpile back to Zig, while another argued that WAT is an IR not meant for human authoring and that the only genuine use case is going backwards from WAT to a high-level language. A notable comparison was drawn to GCC&\#x27;s GIMPLE, whose SSA IR was deliberately designed to look like a subset of C rather than the alien syntax of LLVM IR, and several developers agreed that the parentheses syntax of WAT offers only marginal parser savings for a lot of human pain.
+**Discussion**: Commenters asked whether it would be feasible to crawl the internet&\#x27;s HTTPS endpoints and brute-force keys with a few seconds of budget each, or even have browsers distribute the work by sharing a registry of already-tried keys. Others asked for a plain explanation of the Baby-Step Giant-Step algorithm and whether it is really the best way to start from the easiest values, and questioned what motivation anyone could have for choosing such a small private key — a mistake versus some performance benefit. The thread also invoked the obligatory xkcd comic about random-number security, underscoring how closely the incident matches a long-standing joke about broken randomness.
 
-**Tags**: `#WebAssembly`, `#WAT`, `#compilers`, `#programming languages`, `#intermediate representation`
+**Tags**: `#cryptography`, `#security`, `#ECDSA`, `#private-keys`, `#vulnerability-research`
 
 ---
 
-<a id="item-15"></a>
-## [Darling adds Steam and WebKit support, eyes Mac OS 9](https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/) ⭐️ 7.0/10
+<a id="item-7"></a>
+## [US Banks Send Hashed Social Security Numbers to Reddit and X Ad Pixels](https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/) ⭐️ 8.0/10
 
-Darling, the open-source macOS compatibility layer for Linux, published a development update reporting that Steam now runs under Darling, alongside VLC, Cuphead and Age of Empires II, and that Apple&\#x27;s WebKit engine — the basis of Safari and of every web view inside macOS applications — is now part of Darling&\#x27;s build. The post also outlines a long-term roadmap that includes growing Carbon-era application support and an eventual, far more ambitious goal of Mac OS 9 compatibility. Getting a real browser engine and a major game storefront running widens the range of macOS software that Linux users can run without a virtual machine or Apple hardware, which matters as Macs move to Apple silicon and old Intel Macs fade from use. The stated Mac OS 9 ambition, if pursued, would push Darling beyond its original macOS X-era scope into emulating a completely different legacy operating system. WebKit support is significant because many macOS applications embed a web view and previously failed or degraded without a browser engine, while Steam support matters mainly as a stepping stone toward macOS-only games rather than because many people want the macOS Steam client itself. The Mac OS 9 goal is a markedly different challenge from macOS X compatibility, since Mac OS 9 is an entirely separate operating system with large portions that are poorly or not at all documented.
+Security research published by Melurna found that websites of several major US banks fire Reddit and X \(formerly Twitter\) advertising tracking pixels that transmit customers&\#x27; Social Security numbers in hashed form — and that the pixel is triggered as soon as the value is typed into the form, before the user ever clicks Submit. The report argues the hashing provides no meaningful protection because the SSN space is small enough to be brute-forced. The Social Security number is the single most sensitive identifier for US identity theft and credit fraud, so leaking it to ad platforms — even hashed — effectively de-anonymizes customers and could expose banks to regulatory scrutiny under Gramm-Leach-Bliley-style data-sharing rules. It also shows how routine marketing instrumentation can silently turn a compliance-sensitive form field into a third-party data export channel. The article points to an FTC discussion noting there are only about one billion possible SSNs, so a precomputed lookup table defeats the hashing; commenters calculated that generating SHA-256 hashes for all one billion candidates takes roughly two minutes on a modern CPU. It is unclear from the reporting whether a random salt is applied, and the write-up does not identify the banks by name, though community members pointed to CIT Bank and Northwest Bank as apparent offenders.
 
-hackernews · LubosD · Dec 4, 18:28 · [Discussion](https://news.ycombinator.com/item?id=50764816)
+hackernews · DeepLogin · Dec 4, 12:37 · [Discussion](https://news.ycombinator.com/item?id=50759957)
 
-**Background**: Darling is a free and open-source runtime that lets macOS applications run on Linux without a virtual machine, working much like Wine does for Windows: instead of emulating hardware, it reimplements the macOS libraries and frameworks that programs call. This approach avoids the overhead of full emulation but requires reverse-engineering large amounts of Apple&\#x27;s undocumented behavior. Wine-style compatibility layers have historically gained traction through the combined efforts of projects like Wine, Valve and ReactOS.
+**Background**: A tracking pixel is a small snippet of JavaScript that advertisers place on a site to record visitor actions and match them against ad interactions; Reddit&\#x27;s own documentation says its pixel can capture &quot;match keys&quot; such as hashed emails and external IDs. Advertisers commonly hash identifiers like email addresses before sending them, on the theory that a hash is irreversible — but that assumption only holds when the underlying value has high entropy. A nine-digit SSN does not, since it fits in a search space small enough to enumerate exhaustively, which is why privacy researchers treat hashed SSNs as effectively plaintext.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Darling_%28software%29">Darling (software) - Wikipedia</a></li>
-<li><a href="https://darlinghq.org/">Darling | macOS translation layer for Linux</a></li>
-<li><a href="https://lwn.net/Articles/794871/">Darling : macOS compatibility for Linux [LWN.net]</a></li>
+<li><a href="https://business.reddithelp.com/s/article/reddit-pixel">About the Reddit Pixel | Reddit Ads Help</a></li>
+<li><a href="https://www.reddit.com/r/RedditforBusiness/comments/zkq0zi/data_collection_of_the_reddit_pixel/">Data Collection of the Reddit Pixel : r/RedditforBusiness</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Commenters flagged that the project recently went through turmoil over the use and rejection of AI, with the previous maintainer stepping down over disagreement with AI use, and one commenter welcomed what they saw as a sensible AI policy well suited to current LLM capabilities. Others questioned the practical value of running macOS Steam on Linux, hoped the work could aid iOS development \(while noting Apple silicon exclusivity is closing that window\), and were skeptical that Mac OS 9 support is feasible given how different and poorly documented that OS is.
+**Discussion**: The discussion \(636 points, 247 comments\) was overwhelmingly critical: commenters stressed that hashing all roughly one billion SSNs takes only minutes, making the &quot;anonymization&quot; meaningless, and several were baffled about why a bank would ever think this was acceptable or what business benefit justifies it. Others pressed on attribution — pointing to CIT Bank and Northwest Bank as possible offenders and criticizing Melurna for not naming the banks outright, while one commenter questioned whether X or Reddit might even be paying for such data.
 
-**Tags**: `#Darling`, `#macOS compatibility layer`, `#Linux`, `#reverse engineering`, `#WebKit`, `#open source project`
+**Tags**: `#privacy`, `#security`, `#tracking`, `#data-leakage`, `#banking`
 
 ---
 
-<a id="item-16"></a>
-## [Visualizing Hacker News Who&\#x27;s Hiring Trends](https://hnjobs.mathieularose.com/) ⭐️ 7.0/10
+<a id="item-8"></a>
+## [Unsloth v0.1.929-beta adds Qwen4-35B-A3B support, LoRA training on GGUFs, and new inference engines](https://github.com/unslothai/unsloth/releases/tag/v0.1.929-beta) ⭐️ 7.0/10
 
-A new site called HN Jobs Trends charts monthly activity in Hacker News &\#x27;Who&\#x27;s Hiring?&\#x27; threads, turning the recurring job-post threads into a time-series visualization. Its launch prompted a detailed Hacker News discussion about comment-count timing bias and how the data compares with other labor-market indicators. For engineers and tech workers, the project offers a quick, community-sourced signal of hiring demand, but the discussion shows it should be read alongside official or job-board data rather than as a definitive labor-market index. It also highlights a broader issue: alternative data from online communities can be informative but is highly sensitive to collection methodology. Commenters noted that recent monthly totals are heavily undercounted because many replies arrive after the first few days—one example cited 660 total October comments but only 449 in the first three days—and that the HN series covers too short a period to capture the dot-com bust or the 2008–2009 downturn. The tool visualizes comment activity, not unique job postings or actual hires, so it is a proxy rather than a direct measure of demand.
+Unsloth released v0.1.929-beta, adding local support for Qwen4-35B-A3B, a 35B mixture-of-experts model with 3B active parameters, vision input and 1M-token context, runnable through Unsloth&\#x27;s Dynamic GGUFs starting at roughly 9.3 GB of RAM/VRAM. The same release lets users train a LoRA adapter directly on a downloaded GGUF and introduce two new inference engines, ExLlamaV3 for EXL3 models and Strata for GGUFs. It brings a large, long-context multimodal MoE model within reach of consumer hardware, and GGUF-native LoRA training means users no longer need a separate full-precision base model on disk just to fine-tune. For the local-LLM tooling ecosystem this narrows the gap between “quantized for inference” and “trainable,” which is where most hobbyist and small-team workflows currently break down. Unsloth reports that the 4-bit UD-Q4\_K\_XL quant \(a 35.6 GB download\) ran on a single 32 GB RTX 5090 with vision and the MTP head enabled for speculative decoding, scoring 95.0% on its accuracy test versus 95.3% for BF16, with quants ranging from UD-IQ1\_S \(20.8 GB\) to UD-Q8\_K\_XL \(60.6 GB\). Caveats: this is a beta release, GGUF training is not available in the desktop app on Macs, and image input is recommended at UD-IQ4\_XS or larger.
 
-hackernews · rzk · Dec 4, 15:57 · [Discussion](https://news.ycombinator.com/item?id=50762554)
+github · danielhanchen · Dec 4, 06:30
 
-**Background**: Hacker News runs recurring monthly &\#x27;Who&\#x27;s Hiring?&\#x27; and &\#x27;Who wants to be hired?&\#x27; threads where companies and candidates post opportunities, and aggregators such as HNHIRING have indexed tens of thousands of job ads from these posts. Labor-market analysts often compare such alternative or community data with established indicators such as FRED&\#x27;s Indeed job postings series. Data visualizations are also routinely critiqued for methodology and communication, which is why commenters scrutinized sampling and timing.
+**Background**: Unsloth is an open-source tool for training and running open language models locally with lower memory overhead, and it increasingly ships as a no-code desktop app alongside its library. GGUF is the binary, quantized model file format used by llama.cpp and related executors, designed for fast loading and efficient inference on consumer hardware — which is why it is the default distribution format for local models. Qwen4-35B-A3B is a mixture-of-experts \(MoE\) model: it holds 35B parameters in total but activates only about 3B per token, giving large-model quality at much lower compute cost. LoRA \(low-rank adaptation\) is a lightweight fine-tuning method that trains small adapter weights instead of the full model, and such adapters can now be exported as GGUF files and layered on top of a base GGUF at chat time.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.nber.org/papers/w35196">Making Sense of Labor Market Indicators Amid Data... | NBER</a></li>
+<li><a href="https://unsloth.ai/">Unsloth - Run and Train Models Locally</a></li>
+<li><a href="https://huggingface.co/docs/hub/gguf">GGUF · Hugging Face</a></li>
+<li><a href="https://apxml.com/courses/practical-llm-quantization/chapter-5-quantization-formats-tooling/gguf-format">GGUF File Format Explained (llama.cpp)</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Commenters were generally constructive but skeptical: they flagged the first-days timing skew and short timeline, suggested FRED&\#x27;s Indeed software job postings as a useful comparison that broadly tracks tech hiring sentiment, and debated whether the end of ZIRP rather than AI explains the hiring shift around late 2022. One commenter also reported receiving bot spam after posting in the &\#x27;Who wants to be hired?&\#x27; thread.
-
-**Tags**: `#data-visualization`, `#tech-hiring`, `#labor-market`, `#data-analysis`, `#hacker-news`
+**Tags**: `#Unsloth`, `#Qwen`, `#GGUF`, `#LoRA`, `#Local LLM`
 
 ---
 
-<a id="item-17"></a>
-## [Musk Admits Tesla&\#x27;s HW3 Self-Driving Chip Shipped With a Hardware Defect](https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/) ⭐️ 7.0/10
+<a id="item-9"></a>
+## [Unsloth v0.1.928-beta Adds Qwen4-35B-A3B, GGUF LoRA Training, New Engines](https://github.com/unslothai/unsloth/releases/tag/v0.1.928-beta) ⭐️ 7.0/10
 
-At Tesla&\#x27;s annual shareholder meeting, Elon Musk acknowledged that Hardware 3 \(HW3\), the self-driving computer in roughly 4 million Tesla vehicles, contains a hardware bug originating in third-party IP on the chip. The flaw cuts HW3&\#x27;s effective memory bandwidth to about one-eighth of AI4&\#x27;s, even though it was designed to deliver roughly one-third. Millions of owners were told their HW3 cars already had all the hardware needed for full self-driving, so recasting the shortfall as a defect rather than a compute-demand miscalculation opens the door to billions of dollars in refunds, class actions or settlements. It also puts a spotlight on how automakers integrate and validate licensed third-party semiconductor IP into custom AI chips. The problem is specifically a memory-bandwidth shortfall rather than a lack of raw compute, and Tesla had previously attributed HW3&\#x27;s limitations to FSD requiring more processing power than anticipated. The report is a single-source consumer-tech piece with limited technical detail: it does not identify which IP block, supplier, or silicon revision is at fault, and it notes that settlements are more likely than outright refunds.
+Unsloth v0.1.928-beta ships day-one support for Qwen4-35B-A3B, a 35B mixture-of-experts model with 3B active parameters, vision input and a 1M-token context window, runnable locally through Unsloth&\#x27;s Dynamic GGUFs starting at roughly 9.3 GB of RAM/VRAM. The release also adds LoRA training directly on downloaded GGUF files, two new inference engines \(ExLlamaV3 for EXL3 models and Strata for GGUFs\), Muon and 4-bit AdamW optimizers, FP8 full fine-tuning on L4/RTX 40 GPUs, and image/video search in knowledge bases. Unsloth is one of the main tools for running and fine-tuning open models on consumer hardware, so bundling day-one Qwen4 quantizations, a low-memory MoE inference path and GGUF-native training meaningfully lowers the barrier for local-LLM users. GGUF LoRA training in particular closes a long-standing gap where quantized models could be run but not easily customized, and the new engines give users alternatives to llama.cpp for specific formats. Unsloth claims its 4-bit UD-Q4\_K\_XL quant \(a 35.6 GB download\) scores 95.0% on its accuracy tests versus 95.3% for BF16, and that this quant ran on a single 32 GB RTX 5090 with vision and the MTP speculative-decoding head enabled; quants span UD-IQ1\_S \(20.8 GB\) to UD-Q8\_K\_XL \(60.6 GB\), and IQ4\_XS or larger is recommended for image input. Caveats include that GGUF training is not available in the desktop app on Macs, and this is still a beta release.
 
-rss · Electrek · Dec 4, 17:01
+github · danielhanchen · Dec 4, 04:51
 
-**Background**: HW3, internally designated AP3.0, is Tesla&\#x27;s third-generation Autopilot/Full Self-Driving computer, designed in-house and fitted to vehicles from April 2019 as a replacement for HW2.5; Tesla marketed it as capable of enabling full self-driving through over-the-air software updates. AI4 \(HW4\) is the newer, higher-bandwidth successor computer. &\#x27;Third-party IP&\#x27; in chip design means licensed design blocks — such as memory controllers, physical-layer interfaces or interconnect fabric — that a company like Tesla drops into its own custom system-on-chip; a flaw inside such a block can silently cap bandwidth without showing up as a compute problem. Memory bandwidth matters because neural-network inference is often limited by how fast weights and activations can be moved, not just by how many operations the chip can perform.
+**Background**: Unsloth is an open-source Python library \(also packaged as a free desktop app\) for fast, memory-efficient fine-tuning and local inference of large language models, historically advertised as delivering large training speedups with far less VRAM than standard fine-tuning. GGUF is the single-file model format used by llama.cpp and related tools that bundles quantized weights, tokenizer and metadata so a model can be loaded and run offline; quantization shrinks models to fit consumer hardware at some cost in accuracy. LoRA \(Low-Rank Adaptation\) is a parameter-efficient fine-tuning method that trains a small adapter instead of all model weights, which is why an adapter can later be stacked on top of a base model. Qwen4-35B-A3B is a mixture-of-experts model, meaning only a fraction of its 35B parameters \(about 3B\) are activated per token, keeping inference cheap despite the large total size.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Tesla_Autopilot_hardware">Tesla Autopilot hardware - Wikipedia</a></li>
-<li><a href="https://www.autopilotreview.com/tesla-custom-ai-chips-hardware-3/">Tesla Hardware 3 (Full Self-Driving Computer) Detailed</a></li>
-<li><a href="https://autoedgeview.com/ev-reviews/tesla-hw3-autopilot-fsd-explained">Tesla Hardware 3 (HW3) Explained: Autopilot, FSD &amp; What It ...</a></li>
+<li><a href="https://grokipedia.com/page/Unsloth">Unsloth</a></li>
+<li><a href="https://en.wikipedia.org/wiki/GGUF">GGUF - Wikipedia</a></li>
+<li><a href="https://unsloth.ai/">Unsloth - Run and Train Models Locally</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Tesla`, `#autonomous driving`, `#AI hardware`, `#chip design`, `#hardware defect`
+**Tags**: `#Unsloth`, `#Qwen`, `#local LLM`, `#LoRA`, `#GGUF`
 
 ---
 
-<a id="item-18"></a>
-## [Unsloth v0.1.927-beta adds Qwen4-35B-A3B support, GGUF LoRA training and new engines](https://github.com/unslothai/unsloth/releases/tag/v0.1.927-beta) ⭐️ 6.0/10
+<a id="item-10"></a>
+## [Unsloth v0.1.927-beta ships Qwen4-35B-A3B support, new engines, GGUF LoRA training](https://github.com/unslothai/unsloth/releases/tag/v0.1.927-beta) ⭐️ 7.0/10
 
-Unsloth released v0.1.927-beta, which adds native support for Qwen4-35B-A3B, a 35B Mixture-of-Experts model with 3B active parameters, vision input and a 1M-token context window, runnable through Unsloth&\#x27;s Dynamic GGUFs from roughly 9.3 GB of RAM/VRAM. The release also lets users train a LoRA adapter directly on a downloaded GGUF file, and introduces two new self-hosted inference engines, ExLlamaV3 \(for EXL3 models\) and Strata \(for GGUFs\). This lowers the hardware bar for running and adapting a large vision-capable MoE model locally: a 4-bit GGUF ran on a single 32 GB RTX 5090, and training on GGUFs removes the usual need to keep a separate full-precision checkpoint around. Adding ExLlamaV3 and Strata as first-class engines also gives the local-LLM community more choice in how they serve quantized models. Unsloth&\#x27;s 4-bit UD-Q4\_K\_XL quant \(a 35.6 GB download\) scored 95.0% on the team&\#x27;s accuracy tests versus 95.3% for BF16, and MTP speculative decoding is enabled for any quant; note that in-app GGUF training is not available on Macs. The release also adds adamw\_4bit\_unsloth \(about 1.06 bytes of AdamW state per trained element versus 2 for 8-bit AdamW\), Muon optimizer support, and FP8 full fine-tuning on L4 and RTX 40 GPUs.
+Unsloth released v0.1.927-beta, adding day-one support for Qwen4-35B-A3B — a 35B-parameter MoE model with 3B active parameters, vision input and 1M-token context — runnable via Unsloth Dynamic GGUFs from roughly 9.3 GB of RAM/VRAM. The release also introduces two new inference engines \(ExLlamaV3 for EXL3 models and Strata for GGUFs\) and the ability to train a LoRA adapter directly on a downloaded GGUF file. It gives local-LLM practitioners immediate, actionable capability: a 35B-class multimodal MoE model with 1M context that fits on consumer hardware, plus more inference backends to choose from and a shortcut that removes the traditional merge-and-convert pipeline for deploying fine-tunes. The GGUF-native LoRA training in particular collapses several error-prone export steps into a single in-app workflow. The smallest quant needs about 9.3 GB of RAM/VRAM while 4-bit needs about 24.1 GB, with downloads ranging from UD-IQ1\_S at 20.8 GB to UD-Q8\_K\_XL at 60.6 GB; Unsloth&\#x27;s 4-bit UD-Q4\_K\_XL scored 95.0% on its accuracy tests versus 95.3% for BF16 and ran on a single 32 GB RTX 5090 with vision and the MTP speculative-decoding head enabled. Caveats: GGUF training is not available on Macs in the app, and image inputs are recommended at UD-IQ4\_XS or larger.
 
 github · shimmyshimmer · Dec 4, 02:03
 
-**Background**: Unsloth is an open-source library and desktop app for fine-tuning and running large language models with much lower memory overhead than standard training stacks, and it is also known for its &quot;Dynamic&quot; GGUF quantization algorithm, which selectively chooses precision per layer to keep accuracy high at small file sizes. GGUF is the quantized model format used by llama.cpp and much of the local-inference ecosystem, and until now it was typically treated as an inference-only artifact that had to be converted back before training. Qwen4-35B-A3B is a Mixture-of-Experts model, meaning only about 3B of its 35B parameters activate per token, which keeps inference cheap relative to its total size. ExLlamaV3 is turboderp&\#x27;s optimized quantization and inference library for consumer GPUs, while Strata is a newer GGUF-focused runtime built in part on ExLlamaV3&\#x27;s work.
+**Background**: GGUF is the file format used by llama.cpp and most local inference tools to store quantized model weights, and Unsloth&\#x27;s Dynamic GGUF scheme chooses quantization types per layer rather than uniformly, aiming to preserve accuracy at a given file size. MoE \(mixture-of-experts\) models like Qwen4-35B-A3B keep total parameters large but activate only a fraction per token, which is why a 35B model can run in a small memory footprint. LoRA is a parameter-efficient fine-tuning method that trains small low-rank adapter matrices instead of the full model, but those adapters normally must be merged into the base model and converted to GGUF before llama.cpp-style runtimes can use them — a multi-step, frequently broken pipeline. ExLlamaV3 is a separate inference library for modern consumer GPUs built around the EXL3 quantization format.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://unsloth.ai/docs/basics/dynamic-3.0-ggufs">Unsloth Dynamic 3.0 GGUFs | Unsloth Documentation</a></li>
 <li><a href="https://github.com/turboderp-org/exllamav3">GitHub - turboderp-org/exllamav3: An optimized quantization ...</a></li>
-<li><a href="https://rentry.org/cpu-lora">Finetune LoRA on CPU using llama.cpp</a></li>
+<li><a href="https://shattered.io/merge-lora-adapter-gguf-llama-cpp-ollama-12-steps/">Merge a LoRA Adapter Into GGUF: 12 Steps, 80 Min</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#unsloth`, `#llm-inference`, `#quantization`, `#lora-fine-tuning`, `#qwen`
+**Tags**: `#local-llm-inference`, `#gguf-quantization`, `#qwen4`, `#lora-fine-tuning`, `#moe-models`
 
 ---
 
-<a id="item-19"></a>
-## [CleanYourTV Strips Ads and Bloatware from Android TV and Google TV](https://cleanyour.tv/) ⭐️ 6.0/10
+<a id="item-11"></a>
+## [IEEE Spectrum: Claude Still Falls for Stale Jailbreaks, Igniting Debate](https://spectrum.ieee.org/anthropic-ipo-security) ⭐️ 7.0/10
 
-CleanYourTV \(cleanyour.tv\) is a debloating tool that strips advertising, telemetry packages and bloatware from Android TV and Google TV devices over Wi-Fi, and also swaps the ad-filled default home screen for a cleaner launcher. The project&\#x27;s GitHub repository notes that a coding assistant can walk a user through the whole debloat and launcher swap in roughly fifteen minutes, and the Hacker News thread \(369 points, 139 comments\) focused heavily on using AI agents like Codex and Claude to drive ADB commands. Smart TV owners have little control over the ads and promotional rows that vendors bake into the home screen, and this tool offers a no-root, reversible way to reclaim that experience. The discussion also highlights a practical payoff: reviving sluggish older devices such as a Mi Box S extends their useful life, cutting e-waste and replacement spending. The approach relies on ADB \(Android Debug Bridge\), which requires enabling Developer mode on the TV and is fully reversible — the project advertises a one-line restore and warns users to pick the exact model profile and verify firmware before making changes. Commenters caution that asking a hosted AI agent to do the setup can occasionally trip provider safeguards and get accounts flagged, while raw ADB commands generally do not; there are also analogous projects for LG&\#x27;s webOS.
+An IEEE Spectrum report found that Anthropic&\#x27;s Claude remains vulnerable to old, previously documented jailbreak techniques rather than only novel attacks, and the piece — published in the context of coverage around Anthropic&\#x27;s IPO — drew 266 points and 144 comments on Hacker News. If safety refusals can be bypassed with stale, widely circulated prompts, then safety claims that rest mainly on refusal training are weaker than advertised, which matters for enterprises deploying Claude and for regulators and investors scrutinizing AI labs ahead of a public offering. The discussion also pushes the field toward defense-in-depth architectures rather than treating refusal training as a solved problem. Commenters point out that refusal is not one uniform behavior — recent research shows different refusal and non-compliance categories correspond to geometrically distinct directions in activation space, which complicates simple steering or abliteration-style fixes — and that open-weight uncensored models already supply the same harmful information, making jailbreak resistance partly an information-availability problem. Others note the mirror-image failure mode: Claude refusing mundane requests such as negotiation brainstorming on supposedly ethical grounds.
 
-hackernews · kls0e · Dec 4, 15:44 · [Discussion](https://news.ycombinator.com/item?id=50762368)
+hackernews · speckx · Dec 4, 18:03 · [Discussion](https://news.ycombinator.com/item?id=50764475)
 
-**Background**: Android TV and Google TV are Google&\#x27;s smart-TV platforms, and like any Android device they expose ADB, a command-line tool that lets a computer or phone connect over USB or Wi-Fi to install, uninstall and disable apps and to open a device shell. Debloating typically means using ADB to disable unwanted system packages \(ads, telemetry, promotional apps\) without root, which is why such guides are widely considered low-risk but reversible only if you keep track of what you disabled. Vendors ship these packages as system apps, so they cannot simply be uninstalled from the normal UI.
+**Background**: A jailbreak is a prompt-engineering attack that talks a model past its safety training, typically through role-play, hypothetical framing, or encoded instructions, and it is essentially social engineering aimed at an AI. Labs try to prevent this with refusal training, usually via reinforcement learning from human feedback, which teaches the model to decline disallowed requests. Because refusal training lives inside the model itself, defenders increasingly propose external guardrails: separate filter models, session monitors, and approval checks that gate a model&\#x27;s outputs or actions before anything consequential happens.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://github.com/Gathin23/cleanyourtv">GitHub - Gathin23/cleanyourtv: Debloat any Android or Google TV ...</a></li>
-<li><a href="https://developer.android.com/tools/adb">Android Debug Bridge ( adb ) | Android Studio | Android Developers</a></li>
-<li><a href="https://cleanyour.tv/">CleanYourTV : remove ads and bloat from Android TV and Google TV</a></li>
+<li><a href="https://arxiv.org/html/2602.02132v1">There Is More to Refusal in Large Language Models</a></li>
+<li><a href="https://www.promptfoo.dev/blog/how-to-jailbreak-llms/">Jailbreaking LLMs: A Comprehensive Guide... | Promptfoo</a></li>
+<li><a href="https://www.perplexity.ai/hub/blog/ai-guardrails">AI guardrails: What they are and seven practical examples</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Commenters were broadly positive and swapped hands-on stories: one used Claude to strip junk from a Mi Box S and said it went from barely usable to quite fresh, another had an AI agent read and write the slow TV settings UI over the network to build a low-sensory profile for a migraine-prone partner. A recurring caution was that hosted agents may refuse or flag the work while raw ADB commands do not, and several veterans noted they had done the same thing years earlier with FLauncher and SmartTube, no AI required.
+**Discussion**: Sentiment is broadly skeptical that refusal training can ever be complete: one commenter argues that with open-weight uncensored models already widely downloadable, preventing access to dangerous information is simply not achievable, and another asks whether the problem is solvable at all given that a model must accept arbitrary input while refusing only misaligned requests. The most-upvoted constructive thread proposes assuming the model will eventually be fooled and building security around it, either through approvals-based controls or a tiered design where a separate monitoring model returns a go/no-go signal instead of polluting the base model with refusal training. A dissenting note points out that Claude&\#x27;s real-world failure for them is over-refusal on benign professional tasks, not under-refusal.
 
-**Tags**: `#android-tv`, `#debloating`, `#adb`, `#ai-agents`, `#consumer-privacy`
+**Tags**: `#AI safety`, `#LLM jailbreaks`, `#Anthropic/Claude`, `#guardrails`, `#AI security`
 
 ---
 
-<a id="item-20"></a>
-## [Mozilla&\#x27;s MZLA Rebrands as Thunderbird Technologies Corporation](https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/) ⭐️ 6.0/10
+<a id="item-12"></a>
+## [CleanYourTV Guide Strips Ads and Bloatware from Android TV and Google TV](https://cleanyour.tv/) ⭐️ 7.0/10
 
-In a blog post published in December 2026, the Thunderbird project announced that MZLA Technologies Corporation — the Mozilla Foundation subsidiary that operates the Thunderbird email client — is now named Thunderbird Technologies Corporation. The post frames the rename as the start of a &quot;next chapter,&quot; pointing to expansion &quot;beyond the desktop&quot; and to bringing Thunderbird to Android. The rename signals a strategic shift for one of the most widely used open-source email clients, from a single desktop application toward a multi-product organization spanning mobile apps and possibly services. Because Thunderbird is a flagship community-driven Mozilla-family project, changes to its corporate identity are read by users as a signal about product direction, monetization, and how independent the project really is from Mozilla. The announcement is a corporate renaming rather than a licensing or governance change: Thunderbird remains free and open-source, and the elected Thunderbird Council remains the project&\#x27;s top-level governing body. The post also hints at broader ambitions beyond the mail client, which is what prompted community worry about upselling and added features — and notably, the new name collides with unrelated companies that already trade as &quot;Thunderbird Technologies.&quot;
+CleanYourTV \(cleanyour.tv\) launched as a guide/tool that walks users through removing ads and preinstalled bloatware from Android TV and Google TV devices, typically via ADB commands. Its Hacker News post drew 373 points and 139 comments, where commenters described using AI coding agents such as Claude and Codex to run the ADB cleanup automatically. Smart TV interfaces are increasingly clogged with sponsored home-screen rows and manufacturer apps that slow down modest hardware, so a curated debloating guide gives non-expert users a practical way to reclaim performance and privacy. The discussion also shows AI agents becoming an accessible interface to low-level device tooling, lowering the barrier for ordinary users while raising new questions about platform safeguards. The underlying technique is well-established rather than novel: enabling Developer mode and ADB \(often over Wi-Fi/TCP-IP\), then disabling or uninstalling packages and blocking ad endpoints, with tvbloat-style references noting some packages break the launcher and require rollback. Commenters warn that asking hosted AI assistants to perform this can occasionally trigger refusals or account bans, whereas issuing plain ADB commands manually has so far not triggered the same safeguards.
+
+hackernews · kls0e · Dec 4, 15:44 · [Discussion](https://news.ycombinator.com/item?id=50762368)
+
+**Background**: Android TV and Google TV run on Android, so they expose Android Debug Bridge \(ADB\), a command-line tool that gives a connected computer shell-level access to the device for installing apps, reading logs, and managing system packages. Manufacturers and Google preinstall apps and ad-serving services on these devices, and because TV chipsets are comparatively weak, that load noticeably degrades navigation speed. Debloating communities publish lists of package names that are safe to disable, since removing the wrong one can break the launcher or system updates.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://developer.android.com/tools/adb">Android Debug Bridge (adb) | Android Studio | Android Developers</a></li>
+<li><a href="https://www.makeuseof.com/how-to-use-adb-on-android-tv/">How to Set Up and Use ADB on Android TV - MUO</a></li>
+<li><a href="https://tvbloat.com/">Android TV Debloat: Remove Bloatware and Ads Safely</a></li>
+
+</ul>
+</details>
+
+**Discussion**: The Hacker News thread is largely positive and experience-based: one commenter says running plain ADB commands avoided the refusals and bans others hit when asking Codex or Claude to do the setup, and another revived an old Mi Box S from barely usable to responsive, citing reduced e-waste and cost. Others extend the idea to accessibility tuning \(a 14% brightness, low-sensory setup for a migraine-prone partner\) and note equivalent projects for LG&\#x27;s webOS, while a veteran user points out that launchers like Flauncher and SmartTube have delivered ad-free viewing since 2020–2021 without any AI involvement.
+
+**Tags**: `#android-tv`, `#debloat`, `#privacy`, `#adb`, `#ai-agents`
+
+---
+
+<a id="item-13"></a>
+## [Thunderbird&\#x27;s MZLA Corporation Rebrands as Thunderbird Technologies Corporation](https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/) ⭐️ 7.0/10
+
+In a December 2026 blog post, the Thunderbird project announced that MZLA Technologies Corporation — the Mozilla Foundation subsidiary created in 2020 to house Thunderbird — is being renamed Thunderbird Technologies Corporation. The post frames the change as the project&\#x27;s &quot;next chapter,&quot; following its expansion beyond the desktop with Thunderbird for Android and a growing family of privacy-focused communication and productivity tools. Thunderbird is one of the most widely used open-source email clients, so a corporate identity change signals how the project intends to fund and grow itself — potentially through new products and services — which directly affects the millions of users who rely on it as a free, no-strings desktop client. It also tests the long-standing question of how independent Thunderbird really is from Mozilla. The announcement is a corporate renaming rather than a new legal entity or a change in technical direction, and the post does not spell out whether the new corporation remains a Mozilla Foundation subsidiary. Community members also noted that Thunderbird for Android is essentially a soft fork of K-9 Mail rather than a brand-new product, and that recent rapid interface changes have been controversial.
 
 hackernews · abraham · Dec 4, 18:12 · [Discussion](https://news.ycombinator.com/item?id=50764602)
 
-**Background**: Thunderbird is a free, open-source email and personal information manager founded in 2003 and long associated with Mozilla; it is operated by MZLA Technologies Corporation, a subsidiary of the Mozilla Foundation, which exists to handle the project&\#x27;s business and financial affairs while the code itself is steered by the community-elected Thunderbird Council. In recent years the project expanded to Android by building on K-9 Mail, an existing open-source mobile mail client. Renaming the operating company is therefore a statement about the organization&\#x27;s identity and product scope rather than about the software&\#x27;s license.
+**Background**: Thunderbird was founded in 2003 as a free, open-source email and personal information manager within the Mozilla family, alongside the Firefox browser. As Mozilla shifted focus to Firefox and commercial products, Thunderbird&\#x27;s future became uncertain, and in 2020 the project was moved into MZLA Technologies Corporation, a Mozilla Foundation subsidiary, giving it room to grow its own team and explore new products. Today Thunderbird is described as an independent, community-driven project that remains part of the broader Mozilla ecosystem, and it also offers an Android client derived from the open-source K-9 Mail app.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/">Our next chapter: Thunderbird Technologies Corporation</a></li>
 <li><a href="https://en.wikipedia.org/wiki/Mozilla_Thunderbird">Mozilla Thunderbird - Wikipedia</a></li>
-<li><a href="https://source-docs.thunderbird.net/en/latest/mots/index.html">Governance — Thunderbird Source Docs documentation</a></li>
+<li><a href="https://www.thunderbird.net/en-US/about/">Who We Are — Thunderbird</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Commenters were largely skeptical: several feared a wave of &quot;bloatware&quot; and upsells, with one longtime user objecting to being pushed to sign up for an email service instead of simply checking IMAP mail. Others pushed back on the framing of the Android app as a new product, noting it is essentially a soft fork of K-9 Mail, while some asked whether the project still belongs to Mozilla and a few simply wished the team luck with its privacy-and-openness mission.
+**Discussion**: Hacker News commenters were largely skeptical: several feared a wave of commercial &quot;bloatware&quot; and upsells, with one longtime user objecting to being pushed to sign up for an email service instead of just checking IMAP mail. Others pushed back on the framing of Thunderbird for Android as a new product, calling it a soft fork of K-9 Mail, and at least one commenter asked outright whether the project still belongs to Mozilla; a minority simply wished the team luck with its privacy-and-openness mission.
 
-**Tags**: `#Thunderbird`, `#open-source`, `#email`, `#Mozilla`, `#corporate-restructuring`
+**Tags**: `#Thunderbird`, `#Mozilla`, `#open-source`, `#email clients`, `#corporate restructuring`
 
 ---
 
-<a id="item-21"></a>
-## [Unverified rumor claims ECC P-256 is broken amid NSA post-quantum advisory](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html) ⭐️ 6.0/10
+<a id="item-14"></a>
+## [Unconfirmed Rumors Swirl That ECC P-256 May Be Broken](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html) ⭐️ 7.0/10
 
-A Hacker News thread dissected an unverified rumor — traced back to a Bruce Schneier blog post — that the NIST P-256 elliptic curve has been broken. Commenters quickly noted that the linked Schneier article is actually about the NSA&\#x27;s December 2026 advisory urging organizations to accelerate migration to post-quantum cryptography, not an announcement of any confirmed cryptanalytic break. If P-256 were practically broken, it would undermine a huge share of deployed public-key infrastructure — TLS certificates, Bluetooth pairing, FIDO/WebAuthn hardware tokens and secure boot chains. Even as a rumor, the episode shows how jumpy the security community is about elliptic curves as post-quantum migration pressure mounts. The NSA advisory excludes P-256, X25519/Curve25519 and Ed25519 from its approved algorithm inventory, but commenters stressed that CNSA 1.0 already excluded P-256 back in 2015 and that the X25519/Ed25519 exclusion follows from post-quantum requirements rather than a new classical attack. The most-cited speculation is a sub-exponential \(roughly L\(1/3\)\) discrete-logarithm algorithm that would drop P-256&\#x27;s security from about 2^128 to roughly 2^85 — insecure by cryptographic standards, yet still far beyond any ordinary attacker.
+A Schneier blog post relaying an NSA push toward post-quantum cryptography triggered speculation that NIST P-256 and related elliptic curves such as X25519/Curve25519 and Ed25519 may have been weakened. No confirmed break, paper, or technical evidence has surfaced; the claim rests on vague sourcing and the observation that NSA guidance \(CNSA 2.0\) excludes all curves except P-384 and P-521. P-256 is embedded in TLS certificates, Bluetooth pairing, secure elements, and countless hardware devices, so a genuine break would be one of the most consequential events in modern cryptography. Even unverified rumors matter because they can move standards bodies, vendors, and enterprises to accelerate migration plans. The most-cited hypothesis in the discussion is a hypothetical algorithm reducing discrete-log security in elliptic curves over prime fields from roughly 2^128 to about 2^85 — far below a comfortable security margin, yet still beyond ordinary attackers and plausibly within reach of a nation-state. Notably, the NSA guidance does not single out RSA, and critics point out that P-256 was already excluded from CNSA 1.0 back in 2015, so exclusion alone is not new evidence.
 
 hackernews · arto · Dec 4, 21:25 · [Discussion](https://news.ycombinator.com/item?id=50767100)
 
-**Background**: Elliptic-curve cryptography is a public-key approach built on the algebraic structure of elliptic curves over finite fields; NIST&\#x27;s P-256 curve is one of the most widely deployed, providing roughly 128-bit security with small keys and fast operations. CNSA is the NSA&\#x27;s Commercial National Security Algorithm Suite, which dictates which algorithms US national security systems may use, and CNSA 2.0 phases out most classical elliptic-curve cryptography in favor of post-quantum schemes. The urgency behind that migration comes from the long-term threat of a large quantum computer running Shor&\#x27;s algorithm, which would break both RSA and ECC — a very different scenario from a classical algorithmic advance against P-256.
+**Background**: Elliptic-curve cryptography \(ECC\) builds public-key schemes on the algebraic structure of elliptic curves over finite fields; NIST&\#x27;s P-256 is one of the most widely deployed curves, recommended in SP 800-186 alongside P-384. Its security rests on the assumed hardness of the elliptic-curve discrete logarithm problem, so any algorithmic advance there would weaken every protocol built on the curve. Post-quantum cryptography \(PQC\) is a separate threat model — quantum computers running Shor&\#x27;s algorithm — which is why NSA guidance like CNSA 2.0 mandates a transition to PQC algorithms and restricts ECDH/ECDSA to P-384 and P-521.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://en.wikipedia.org/wiki/Elliptic-curve_cryptography">Elliptic-curve cryptography - Wikipedia</a></li>
-<li><a href="https://www.nsa.gov/Resources/CNSA-Suite/">CNSA Suite - National Security Agency/Central Security Service</a></li>
-<li><a href="https://hackernoon.com/nsa-flags-p-256-and-x25519-after-ai-labs-disclose-cryptography-discoveries">NSA Flags P-256 and X25519 After AI Labs Disclose ...</a></li>
+<li><a href="https://www.bitsight.com/blog/is-nist-p-256-elliptic-curve-broken">Is NIST P-256 Broken? Security Risks and What Comes Next ...</a></li>
+<li><a href="https://cipherstance.com/knowledge/quantum-threat/elliptic-curves-fall-first/">ECC Quantum Risk: 2026 Estimates For Breaking P-256 ...</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Commenters generally respected Schneier&\#x27;s judgment but criticized the pattern of leaking vague rumors from unofficial sources, arguing that any real advance against P-256 requires an explicit, official statement. One commenter \(layer8\) pointed out that the apparent P-256 &quot;call-out&quot; is simply a restatement of CNSA 1.0&\#x27;s 2015 rules, which most public commentators seemed to miss, while another \(tezza\) joked about Bluetooth devices relying on P-256 and a comeback of war-driving attacks on headphones and keyboards.
+**Discussion**: Commenters treat Bruce Schneier as a sober source but criticize the pattern of leaking vague rumors from unofficial channels before any technical evidence exists. The dominant speculation is a hypothetical sub-exponential discrete-log advance cutting P-256, Curve25519, and Ed25519 to roughly 85-bit security, while skeptics argue the NSA document merely restates CNSA 1.0&\#x27;s 2015 exclusion of P-256 and demand an explicit official statement before drawing conclusions.
 
-**Tags**: `#cryptography`, `#elliptic-curves`, `#post-quantum`, `#NSA`, `#security-rumors`
+**Tags**: `#cryptography`, `#elliptic-curve-cryptography`, `#post-quantum-cryptography`, `#NSA`, `#security`
+
+---
+
+<a id="item-15"></a>
+## [The spectrum between coding and vibe coding](https://dmitryfrank.com/articles/ai_for_coding_in_2026) ⭐️ 7.0/10
+
+A 2026 article by Dmitry Frank, discussed on Hacker News, argues that AI-assisted development is not a binary choice but a spectrum of working modes — commenters refer to levels such as &\#x27;vibezero&\#x27;, &\#x27;vibereview&\#x27;, &\#x27;vibejunior&\#x27; and &\#x27;vibefull&\#x27;, each trading off understanding and review depth against speed. The discussion adds practical variants like &\#x27;vibe search&\#x27;, where developers use agentic search and research without letting the model touch the code directly. Most engineering teams are now somewhere on this spectrum whether they have decided to be or not, so having explicit vocabulary for review depth and trust levels helps teams set norms instead of drifting. The discussion also highlights a real tension: delivery pressure from leadership versus the ability to personally vouch for the code that ships. Commenters note that AI usage tends to beget more AI usage, because models perform best in human-written codebases where existing APIs and patterns act like lane markings a self-driving car can follow, and one developer reports that comprehensive tests simulating real usage scenarios, run on every commit, are the main safeguard for accepting code they have not fully read. Another adds that their per-line checking is decreasing at work while caring much less about internal quality for throwaway personal apps.
+
+hackernews · dimonomid · Dec 4, 16:33 · [Discussion](https://news.ycombinator.com/item?id=50763084)
+
+**Background**: The term &\#x27;vibe coding&\#x27; emerged in early 2025 and remains loosely defined: developers describe what they want in natural language, an AI generates or edits the code, and they iterate with minimal reading of the result. Because such code can be produced far faster than a human can verify it, the practical question becomes how much review, testing, and understanding a given piece of software actually requires — which is what the spectrum framing tries to answer.
+
+<details><summary>References</summary>
+<ul>
+<li>Vibe Coding vs Traditional Coding: Comparison, Advantages, and Risks</li>
+
+</ul>
+</details>
+
+**Discussion**: The Hacker News commenters largely agree the spectrum framing is useful but push back on treating it as a stable compromise, since AI use tends to expand once adopted and leadership demands for speed create an incentive toward &\#x27;vibefull&\#x27; regardless of individual preference. Practical counterweights offered include strict review with heavy back-and-forth during coding, a separate &\#x27;vibe search&\#x27; mode, and comprehensive automated tests as the trust anchor.
+
+**Tags**: `#AI-assisted coding`, `#vibe coding`, `#software engineering`, `#developer workflows`, `#Hacker News discussion`
+
+---
+
+<a id="item-16"></a>
+## [Got PQC? Checker Sparks Debate on Post-Quantum Migration](https://www.gotpqc.com/) ⭐️ 7.0/10
+
+A site called Got PQC \(gotpqc.com\) offers a readiness checker that tells visitors whether their TLS connections already use post-quantum cryptography, and it reached the front page of Hacker News with 291 points and 155 comments. Commenters quickly extended the tooling discussion by pointing to alternative checkers such as ismywebsitepostquantum.vercel.app, Qualys SSL Labs, and Firefox&\#x27;s built-in DevTools security panel. Post-quantum migration is moving from standards documents into operational reality, and simple readiness checkers let site operators see in seconds whether their TLS stack already negotiates hybrid or pure PQC key exchange. The discussion highlights that the web ecosystem can switch relatively easily, while large fleets of constrained devices and their operators face a far harder and more expensive path. The checks are only a snapshot of what a single client-server handshake negotiates at that moment, so results depend on the browser and server configuration used; several commenters recommended cross-checking with SSL Labs or Firefox&\#x27;s F12 Network &gt; Security tab. The thread also raised the practical constraint that IoT devices often pair small CPUs with hardware accelerators that are fixed to specific elliptic-curve operations, making an in-field algorithm swap nearly impossible.
+
+hackernews · owenthejumper · Dec 4, 11:50 · [Discussion](https://news.ycombinator.com/item?id=50759568)
+
+**Background**: Post-quantum cryptography \(PQC\) refers to public-key algorithms designed to resist attacks from future quantum computers, which could break widely used schemes such as RSA and elliptic-curve cryptography \(ECC\). NIST has already published initial PQC standards and urges organizations to begin migrating now, even though large-scale quantum computers are still years away. In TLS, the practical first step is hybrid key exchange, where a classical algorithm such as ECDHE is combined with a PQC algorithm like ML-KEM so that the connection stays secure if either one is broken.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Post-quantum_cryptography">Post-quantum cryptography - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Elliptic-curve_cryptography">Elliptic-curve cryptography - Wikipedia</a></li>
+<li><a href="https://www.nist.gov/pqc">Post-quantum cryptography | NIST</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Sentiment was engaged but skeptical: one commenter argued that framing this as a general PQC problem may muddy the waters, since the current concern looks more like an ECC-specific issue than a sign of a quantum breakthrough. Others focused on practicalities, noting that many operators will simply wait for Let&\#x27;s Encrypt to ship PQC, that frequent ECC key rotation may end up being the pragmatic answer, and that IoT devices with soon-to-be-worthless accelerators are the real pain point.
+
+**Tags**: `#post-quantum cryptography`, `#TLS`, `#ECC`, `#IoT security`, `#web security`
+
+---
+
+<a id="item-17"></a>
+## [Tarides Unveils Wax: A Rust-Like, Round-Trip Syntax for WebAssembly](https://tarides.com/blog/2026-11-26-wax/) ⭐️ 7.0/10
+
+Tarides announced Wax, a Rust-like, more readable syntax for WebAssembly, shipped with an OCaml toolchain that converts between Wax, WAT \(the standard WebAssembly text format\) and binary Wasm in every direction — including the reverse arrow from WAT back into the higher-level form. The project is validated against the official WebAssembly spec test suite plus a differential, round-trip fuzzing harness to ensure conversions preserve meaning. WAT is designed primarily as a display and debugging format for the binary rather than something humans write, so Wax lowers the barrier to hand-authoring Wasm and gives toolchain developers a readable target for generated code. The reverse direction is the genuinely novel part: it opens the door to decompilation and inspection workflows where a compiled .wasm module can be lifted back into a higher-level, editable representation. Wax keeps a direct correspondence to WebAssembly concepts rather than hiding them, so it reads like Rust but still maps one-to-one onto Wasm&\#x27;s structures, and Tarides built it partly out of necessity because the wasm\_of\_ocaml runtime is roughly 27,000 lines of hand-written WebAssembly spread across about 50 .wat files. It is an ergonomics and tooling improvement rather than a change to Wasm itself, and it does not alter the binary format or the underlying execution model.
+
+hackernews · theanonymousone · Dec 4, 15:12 · [Discussion](https://news.ycombinator.com/item?id=50761885)
+
+**Background**: WebAssembly is a portable binary code format for a stack-based virtual machine, designed as a compilation target for languages like C, C++, Rust and Go, and it also has a textual counterpart called WAT that lets humans read and edit the binary in a text editor. WAT&\#x27;s S-expression, parenthesis-heavy syntax mirrors the binary&\#x27;s structure closely, which makes parsing trivial but makes hand-authoring painful. In compiler terminology, both Wasm and formats like LLVM IR are intermediate representations \(IR\): data structures used between source and target languages to enable optimization and translation, and IRs are usually written by machines, with tools running in one direction only.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://tarides.com/blog/2026-11-26-wax/">Wax: A User-Friendly Syntax for WebAssembly | Tarides</a></li>
+<li><a href="https://ocsigen.org/wax/">Introduction - Wax Documentation</a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/WebAssembly/Guides/Understanding_the_text_format">Understanding WebAssembly text format - MDN Web Docs</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Intermediate_representation">Intermediate representation - Wikipedia</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Commenters were broadly positive about the ergonomics but split on the practical niche: gavinray argued the forward direction is essentially just Rust compiled to Wasm and that the only genuine use case is the WAT-to-high-level reverse path, while julesrms welcomed anything replacing the parenthesis syntax, calling the parser savings marginal. pcwalton drew an insightful parallel to GCC&\#x27;s GIMPLE, whose SSA IR was deliberately designed to look like a subset of C, unlike LLVM IR&\#x27;s very different syntax — suggesting readability has real precedent, and Wasm could go even further since it has high-level control flow. Others riffed on the WAT name&\#x27;s callback to the famous &quot;Wat&quot; talk and mused about transpiling Wax to Zig.
+
+**Tags**: `#WebAssembly`, `#programming languages`, `#compiler IR`, `#syntax design`, `#developer tooling`
+
+---
+
+<a id="item-18"></a>
+## [Darling reports Steam and WebKit progress, charts a path to Mac OS 9](https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/) ⭐️ 7.0/10
+
+The Darling project published a progress update detailing work toward running Steam and WebKit inside its macOS-on-Linux runtime, and outlined an ambitious longer-term roadmap that includes Mac OS 9 compatibility. The post frames these ports as concrete milestones on the way to broader macOS application support without a virtual machine. Darling is one of the few open-source efforts that tries to run unmodified macOS binaries on Linux at near-native speed, and each framework it reimplements — graphics, networking, web rendering — widens the set of real-world applications that can work. It also offers a potential fallback path for developers who depend on macOS-only tooling as Apple&\#x27;s platform becomes increasingly locked to its own hardware. Darling works by pairing a Mach-O binary loader with a userspace kernel server called darlingserver, which reimplements Mach IPC, POSIX and Darwin syscall interfaces on top of Linux rather than emulating hardware. The Mac OS 9 portion of the roadmap is far more speculative: Mac OS 9 is an entirely different operating system from Mac OS X, with large parts of its API surface poorly or not at all documented.
+
+hackernews · LubosD · Dec 4, 18:28 · [Discussion](https://news.ycombinator.com/item?id=50764816)
+
+**Background**: Darling is a free and open-source macOS compatibility layer for Linux, similar in spirit to Wine: instead of emulating a Mac, it provides alternative implementations of the libraries and frameworks that macOS programs call, so binaries run directly. That makes heavyweight applications like Steam and WebKit — both of which lean heavily on graphics, networking and web-engine APIs — natural stress tests and milestones for the project.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Darling_%28software%29">Darling (software) - Wikipedia</a></li>
+<li><a href="https://darlinghq.org/">Darling | macOS translation layer for Linux</a></li>
+<li><a href="https://github.com/darlinghq/darling">GitHub - darlinghq/ darling : Darwin/ macOS emulation layer for Linux</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Commenters noted the project went through turmoil in recent months over its use of AI, with the previous maintainer stepping down in disagreement and one reader praising the resulting AI policy as a sensible fit for what current LLMs can do. Others questioned the practical motivation for running macOS Steam on Linux — perhaps a stepping stone to macOS-only games — lamented the closing interoperability window for iOS development as macOS goes Apple-silicon-only, and were skeptical of the Mac OS 9 goal given its undocumented APIs.
+
+**Tags**: `#compatibility-layer`, `#macOS-on-Linux`, `#Darling`, `#WebKit`, `#open-source`
+
+---
+
+<a id="item-19"></a>
+## [Artist-engineer pen-plots Bitcoin&\#x27;s secp256k1 elliptic curve](https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve) ⭐️ 7.0/10
+
+An artist-engineer published a project in which Bitcoin&\#x27;s secp256k1 elliptic curve is rendered as physical pen-plotter drawings, accompanied by a written exploration of the curve&\#x27;s mathematics and of why Bitcoin uses it instead of the NIST-recommended P-256. The post walks through the curve&\#x27;s unusual status and the long-running suspicions around NSA-influenced standardized curves. The piece turns an abstract cryptographic primitive into something tangible, making elliptic-curve cryptography approachable for readers who would never read a standards document. It also resurfaces an important piece of Bitcoin lore — the choice of a non-standard curve — and the Hacker News thread \(169 points, 44 comments\) shows the visualization sparked substantive discussion about cryptography history rather than just admiration of the art. The write-up centers on the fact that secp256k1 was long the odd one out: nearly everyone used the officially recommended P-256, whose constants derive from an unexplained NSA-supplied seed that cryptographers had publicly questioned since 1999, and in 2007 two Microsoft researchers showed that a different NIST-standardized construction, Dual EC, could be backdoored. Because the plot is of a curve over a finite field, the drawings are inevitably a representation rather than a literal picture, and the author notes that physical prints are available.
+
+hackernews · futurecat · Dec 4, 16:47 · [Discussion](https://news.ycombinator.com/item?id=50763308)
+
+**Background**: Elliptic-curve cryptography \(ECC\) builds public-key systems on curves of the form y² = x³ + ax + b defined over a finite field; secp256k1, with a = 0 and b = 7, is the curve Bitcoin uses for its ECDSA and Schnorr signatures. Pen plotting is a physical rendering technique in which a computer-controlled plotter draws vector paths with an actual pen, producing algorithmic art with visible ink lines. NIST&\#x27;s P-256 and the Dual EC random number generator are separate standardized artifacts: P-256 is a curve, while Dual EC is a pseudo-random number generator, a distinction that became central to the discussion.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://news.ycombinator.com/item?id=50763308">I pen plotted secp 256 k 1 (Bitcoin&#x27;s elliptic curve ) | Hacker News</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dual_EC_DRBG">Dual_EC_DRBG - Wikipedia</a></li>
+<li><a href="https://crypto.stackexchange.com/questions/18965/is-secp256r1-more-secure-than-secp256k1">elliptic curves - Is secp 256 r1 more secure than...</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Commenters were largely enthusiastic, with one noting they had turned related elliptic-curve art by Hajouji and Trettel into sterling silver pins, and another asking for \(and finding\) a print version. Security expert tptacek corrected a common misconception: Dual EC is not a &quot;backdoored curve&quot; but a random number generator keyed with a public key whose private counterpart the government holds, and he noted there are no known backdoored curves and that this prospect is not why Bitcoin uses secp256k1. Others asked which parts of the images are mathematical versus artistic interpretation, reflecting a general appetite for the underlying reasoning.
+
+**Tags**: `#cryptography`, `#elliptic-curves`, `#bitcoin`, `#data-visualization`, `#pen-plotting`
+
+---
+
+<a id="item-20"></a>
+## [HN Jobs Trends charts tech hiring from &\#x27;Who&\#x27;s Hiring&\#x27; threads](https://hnjobs.mathieularose.com/) ⭐️ 7.0/10
+
+A new site at hnjobs.mathieularose.com charts long-term trends in tech hiring by counting comments in Hacker News&\#x27; recurring &\#x27;Ask HN: Who is hiring?&\#x27; threads. The dashboard reached the front page of HN with roughly 290 points and 165 comments, most of which focused on interrogating how the numbers are collected rather than on the charts themselves. Hiring data from official sources is often delayed, paywalled, or hard to interpret, so a free, continuously updated proxy built from a developer community&\#x27;s own job threads gives engineers and job seekers a fast read on labor demand. It also shows how a widely shared informal indicator can shape perceptions of the tech job market even when its methodology is imperfect. The site&\#x27;s biggest weakness, flagged by commenters, is that the most recent months are severely undercounted because comments keep arriving long after a thread is posted — the October thread shows 660 comments, but only 449 landed within the first three days, while the December thread was only about 2.5 days old at the time of discussion. That lag also appears to be shifting over time: in 2015 about 81% of comments arrived within the first 24 hours, a share that has since fallen.
+
+hackernews · rzk · Dec 4, 15:57 · [Discussion](https://news.ycombinator.com/item?id=50762554)
+
+**Background**: Every month, the Hacker News account &\#x27;whoishiring&\#x27; posts an &\#x27;Ask HN: Who is hiring?&\#x27; thread in which each top-level comment is typically a company advertising an open role, alongside a companion &\#x27;Who wants to be hired?&\#x27; thread for job seekers. Because these threads are public and consistently formatted, developers periodically scrape them to build proxies for tech hiring demand. Any such proxy carries selection bias: it only reflects companies that choose to post on Hacker News, so it samples a particular slice of startups and tech firms rather than the labor market as a whole.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://news.ycombinator.com/item?id=50716606">Ask HN: Who is hiring ? (December 2026) | Hacker News</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Selection_bias">Selection bias - Wikipedia</a></li>
+<li><a href="https://www.frbsf.org/research-and-insights/publications/economic-letter/divergent-signals-about-labor-market-slack-covid-19/">The Divergent Signals about Labor Market Slack - San Francisco Fed</a></li>
+
+</ul>
+</details>
+
+**Discussion**: Commenters broadly liked the tool but pushed hard on its methodology, warning that recent months are badly undercounted and that a different signal — the FRED/Indeed software job postings index — tracks the industry&\#x27;s heat better. Several argued the post-2022 downturn is better explained by the end of ZIRP than by AI, and others noted HN&\#x27;s history is too short to capture the dot-com bust or the 2008–2009 cooldown, making this the first real downturn some mid-career engineers have seen; one commenter also complained about bots spamming replies to their &\#x27;Who wants to be hired?&\#x27; post.
+
+**Tags**: `#hiring-trends`, `#data-visualization`, `#tech-job-market`, `#data-analysis`, `#hacker-news-meta`
+
+---
+
+<a id="item-21"></a>
+## [Musk Admits Tesla HW3 Self-Driving Chip Has Third-Party IP Defect](https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/) ⭐️ 7.0/10
+
+At Tesla&\#x27;s annual shareholder meeting, Elon Musk admitted that Hardware 3 \(HW3\), the self-driving computer in roughly 4 million Tesla vehicles, has a hardware bug caused by a flaw in third-party IP on the chip. That flaw cuts HW3&\#x27;s effective memory bandwidth to about one-eighth of AI4&\#x27;s, when it was originally designed to deliver roughly one-third. This is the first time Tesla has attributed HW3&\#x27;s shortfall to a defect rather than simply to self-driving requiring more compute than expected, which directly undercuts the promise made to millions of owners that their cars already had all the hardware needed for Full Self-Driving. The admission could expose Tesla to billions of dollars in refunds or, more likely, class-action settlements. Musk did not say which third-party IP block is affected or whether a software workaround exists, and the reported remedy path is a physical computer replacement rather than an over-the-air fix. The admission also lands just days after reports that Tesla scrapped its planned AI4.5 chip over memory-bandwidth problems, suggesting data-movement limits are a recurring theme in Tesla&\#x27;s in-house compute roadmap.
+
+rss · Electrek · Dec 4, 17:01
+
+**Background**: Tesla introduced HW3 in 2019 as the computer that would enable Full Self-Driving, and Musk at the time said cars built with it had the hardware necessary for full autonomy. &quot;Third-party IP&quot; refers to reusable circuit designs — such as memory controllers, PHYs and interconnect blocks — that chip designers license from outside vendors instead of building in-house; a bug in one of these blocks can silently degrade performance in ways that only surface under real workloads. Memory bandwidth, the rate at which a processor can read from and write to RAM, is often the binding constraint for running neural networks in a car, so a shortfall of this size directly limits how large a driving model the hardware can run.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/">Tesla reportedly kills AI4.5 chip, leaving cars with no next ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tesla_Autopilot">Tesla Autopilot - Wikipedia</a></li>
+<li><a href="https://www.evdances.com/blogs/news/elon-musk-confirms-hw3-self-driving-computers-must-be-replaced-retrofit-limited-to-fsd-buyers">Elon Musk Confirms HW 3 Self - Driving Computers Must Be...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Tesla`, `#HW3`, `#autonomous driving`, `#hardware defect`, `#FSD`
 
 ---
 
 <a id="item-22"></a>
-## [Pen-Plotting Bitcoin&\#x27;s secp256k1 Elliptic Curve](https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve) ⭐️ 6.0/10
+## [Open-Source &\#x27;chumps&\#x27; Project Offers a Free Volumetric Capture Pipeline](https://ritmps.github.io/chumps/) ⭐️ 6.0/10
 
-An artist-engineer published a project pen-plotting secp256k1, the elliptic curve Bitcoin uses for signatures, turning its mathematical structure into physical line drawings. The Hacker News post drew 169 points and 43 comments, with readers discussing the visualization, Dual EC, and the line between mathematical rendering and artistic interpretation. It shows how cryptographic abstractions can be made tangible through generative art and physical fabrication, helping non-specialists engage with elliptic-curve concepts. The discussion also corrects a common misconception about Dual EC, reinforcing that Bitcoin&\#x27;s choice of secp256k1 was not simply a reaction to a &\#x27;backdoored curve.&\#x27; The post offers prints of the plotted artwork, and commenters noted related work by Hajouji and Trettel on elliptic-curve art, including a sterling-silver pin fabricated with Python in Grasshopper. A key technical caveat from the thread is that Dual EC is a keyed random-bit generator with a suspected NSA-held private backdoor, not an elliptic curve with hidden parameters.
+A project called &quot;chumps&quot; has been published at ritmps.github.io/chumps as an open-source volumetric capture pipeline, offering a freely available toolchain for reconstructing 3D volumetric representations from captured footage. The release was shared on Hacker News, where it reached roughly 105 points and generated a substantive practitioner discussion. Volumetric capture tooling has largely been the domain of commercial vendors and well-funded research labs with proprietary multi-camera rigs and closed software stacks, so a freely available open-source pipeline lowers the barrier for independent creators, students, and small studios. It also gives graphics and computer-vision practitioners a reusable baseline they can inspect, modify, and benchmark against rather than building a reconstruction stack from scratch. The public material is a project page rather than a deep technical write-up, so specifics such as the required camera arrangement, the underlying reconstruction method \(for example neural radiance fields versus 3D Gaussian splatting\), hardware requirements, and the exact license are not confirmed by the available sources and are best checked directly on the site. Readers evaluating it for production use should verify supported capture setups and output formats before committing.
 
-hackernews · futurecat · Dec 4, 16:47 · [Discussion](https://news.ycombinator.com/item?id=50763308)
+hackernews · bongoherbert · Dec 4, 18:01 · [Discussion](https://news.ycombinator.com/item?id=50764457)
 
-**Background**: secp256k1 is a 256-bit elliptic curve standardized by SECG; Bitcoin uses it for public-key cryptography, keys, and signatures. Unlike NIST P-256, secp256k1 has no unexplained seed in its parameters. A pen plotter is a computer-controlled drawing machine that moves a pen over paper, often used for generative art. Dual\_EC\_DRBG was a NIST random-number standard whose suspected NSA backdoor involved a secret key, not a hidden curve property.
+**Background**: Volumetric capture, also called volumetric video, records a three-dimensional space or performance — a person, object, or location — rather than a flat image, so the result can be viewed from any angle on 3D displays or in VR headsets. The process typically combines multiple cameras and depth sensors with photogrammetry, computer graphics, and other computational techniques to reconstruct a volume from many two-dimensional views, and the viewer usually explores the result inside a real-time engine. Commercial systems such as those from Sony and Evercoast target advertising, entertainment, and sports, but they generally require specialized rigs and proprietary software, which is the gap open-source projects aim to close.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Dual_EC_DRBG">Dual_EC_DRBG - Wikipedia</a></li>
-<li><a href="https://projectbullrun.org/dual-ec/">Dual EC DRBG - projectbullrun.org</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Volumetric_capture">Volumetric capture</a></li>
+<li><a href="https://www.makeuseof.com/what-is-volumetric-capture-and-how-does-it-work/">What Is Volumetric Capture and How Does It Work? - MUO What Is Volumetric Capture and How Does It Work? Volumetric Capture Technology That Goes Beyond ... Evercoast | Multicamera, 4D Spatial Video | Enterprise ... Volumetric Video Explained: Capture, Uses and Limits What is Volumetric Video: A Beginner&#x27;s Guide | Arcturus</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Commenters praised the craft and shared related physical-fabrication experiments, including silver pins based on elliptic-curve art. tptacek&\#x27;s correction clarified that Dual EC is a keyed RNG rather than a backdoored curve, while another reader asked which parts of the images are mathematical and which are artistic interpretation.
-
-**Tags**: `#elliptic-curves`, `#cryptography`, `#bitcoin`, `#data-visualization`, `#generative-art`
+**Tags**: `#volumetric-capture`, `#open-source`, `#3d-reconstruction`, `#computer-graphics`, `#computer-vision`
 
 ---
 
 <a id="item-23"></a>
-## [HN Debates Essay on the Rising Cost of Avoiding Embarrassing Work](https://tornikeo.com/avoiding-embarrassment/) ⭐️ 6.0/10
+## [Essay on the &\#x27;laptop class&\#x27; avoiding embarrassment sparks Hacker News debate](https://tornikeo.com/avoiding-embarrassment/) ⭐️ 6.0/10
 
-An essay titled &quot;Avoiding Embarrassment Is Getting Expensive&quot; on tornikeo.com reached the front page of Hacker News, drawing 429 points and 249 comments. The piece argues that the career cost of steering clear of embarrassing work — financial uncertainty, rejection, confrontation, and looking stupid in front of peers — is rising. The thread is a window into how tech workers reason about status, risk and career choice, and it reveals the community&\#x27;s growing skepticism toward viral career-advice essays. Its significance is sociological rather than technical: it captures a live argument about what kind of work the &quot;laptop class&quot; considers legitimate. Top commenters note that the linked page is an SEO re-post of someone else&\#x27;s original X \(Twitter\) thread, which undercuts its claim to originality, and they argue the essay never actually establishes embarrassment as the core issue since many demanding jobs involve little of it. The essay&\#x27;s strongest evidence, critics say, is really about tolerance for financial risk rather than social embarrassment.
+A short essay published at tornikeo.com argues that white-collar &quot;laptop class&quot; workers are paying an increasingly high price to avoid embarrassing or uncomfortable work, and that the willingness to look stupid in front of peers is what actually commands a premium. The piece reached the front page of Hacker News, drawing 431 points and 249 comments. The piece touches a live nerve in the tech labor market, where well-paid knowledge workers are increasingly anxious about the durability of their roles and the social meaning of their work. The resulting thread became more valuable than the essay itself, turning into a wide-ranging argument about class, exploitation, and authenticity in office work. Commenters note that the submitted link is an SEO copy of an original post on X rather than the primary source, and argue the essay never substantiates &quot;embarrassment&quot; as the core issue, since trades like hanging drywall or installing outlet boxes are hard and tiring but not embarrassing. Others reframe the phenomenon as discomfort with exploitation and performed inauthenticity, adding a neurodiversity angle about justice sensitivity being more common among technical workers.
 
 hackernews · tornikeo · Dec 4, 07:29 · [Discussion](https://news.ycombinator.com/item?id=50757548)
 
-**Background**: Hacker News is a technology and startup forum run by Y Combinator, where stories are ranked by votes and the comment section often becomes more substantive than the linked article. The submission belongs to a popular genre of career-advice writing aimed at well-paid knowledge workers — called the &quot;laptop class&quot; in this thread — who must choose between lucrative but unglamorous work and prestigious but risky work. Because such essays spread widely, HN commenters routinely scrutinize their provenance, framing and hidden assumptions.
+**Background**: The term &quot;laptop class&quot; was coined during the COVID-19 pandemic to describe middle- and upper-class professionals and managers who could work remotely while others could not, creating a perceived new class divide. The essay extends that framing to the idea that knowledge workers now pay a rising premium to avoid tasks that feel humiliating or confrontational. Hacker News is a widely read tech-and-startup forum where such opinion pieces often trigger long, skeptical comment threads.
 
-**Discussion**: Commenters largely push back on the essay&\#x27;s framing: Animats points out it is an SEO copy of an original X thread and argues that many hard jobs, like hanging drywall or installing outlet boxes, carry no embarrassment once you learn them, while arexxbifs objects to the implied status judgments about nightclub and waste-management entrepreneurs. dbspin reframes the discomfort as unease about exploitation and the performance of inauthenticity, and ceuk argues that &quot;financial uncertainty,&quot; not embarrassment, is doing the real explanatory work.
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/White-collar_worker">White-collar worker - Wikipedia</a></li>
+<li><a href="https://www.techrepublic.com/article/the-pandemic-created-a-perceived-new-class-division-the-laptop-class-vs-everyone-else/">The pandemic created a perceived new class division: the ...</a></li>
 
-**Tags**: `#career`, `#tech-culture`, `#opinion`, `#hacker-news-discussion`, `#sociology-of-work`
+</ul>
+</details>
+
+**Discussion**: The overall sentiment was skeptical of the essay&\#x27;s framing rather than hostile: top commenters flagged the SEO copy, argued the embarrassment thesis is unproven, and pushed back on implied class and intelligence judgments about entrepreneurs in nightlife or waste management. Several reframed the real driver as discomfort with exploitation and inauthenticity, while others argued that &quot;financial uncertainty&quot; is doing most of the explanatory work and that the issue is really about risk, not embarrassment.
+
+**Tags**: `#career`, `#labor-market`, `#essay`, `#class-and-work`, `#hacker-news-discussion`
 
 ---
 
 <a id="item-24"></a>
-## [Digital Antiquarian Retrospective Revisits Classic CRPG Icewind Dale](https://www.filfre.net/2026/12/icewind-dale/) ⭐️ 6.0/10
+## [Multiverse Computing&\#x27;s Ash Compresses π0.5 Robotics Model for 8 GB Edge Boards](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) ⭐️ 6.0/10
 
-Jimmy Maher&\#x27;s Digital Antiquarian blog published a retrospective essay in December 2026 on Icewind Dale, Black Isle Studios&\#x27; 2000 Infinity Engine dungeon-crawling CRPG. The piece was picked up on Hacker News, where the thread reached 164 points and 106 comments. The essay and its discussion highlight how the late-1990s/early-2000s Infinity Engine design — isometric, real-time-with-pause, party-based combat — still shapes how players and designers judge modern RPGs, and why the genre&\#x27;s back catalogue keeps drawing fresh critical attention. It also shows the enduring pull of a well-made historical essay among a technically minded audience that never stops arguing about game design trade-offs. Icewind Dale is remembered less for story than for letting players build an entire six-character party from scratch and for combat refinements over Baldur&\#x27;s Gate on the same engine; the article is a cultural-history essay rather than a technical or development post-mortem. The HN thread, by contrast, is largely opinion and nostalgia, with little bearing on software engineering or research.
+Multiverse Computing announced Ash on December 4, 2026, releasing two compact Physical AI models — Ash-Droid and Ash-Libero — with 1.51 billion and 1.46 billion parameters respectively, both derived from Physical Intelligence&\#x27;s π0.5 vision-language-action model. The models are roughly 60% smaller than the original π0.5 checkpoint and can run on a Jetson Orin Nano Super with 8 GB of memory, a device on which π0.5 exhausted available memory. Running vision-language-action models on cheap, low-power edge hardware rather than GPU servers is a key bottleneck for deploying embodied AI at scale, so a working ~1.5B-parameter VLA that fits in 8 GB matters for cost, latency, and privacy in real robots. It also reflects a broader trend of vendors shipping smaller, distilled derivatives of frontier robotics foundation models instead of training new ones from scratch. Multiverse Computing claims Ash outperforms the original π0.5 on MolmoSpaces, RoboLab, and LIBERO-PRO, but those figures come from the company&\#x27;s own reruns rather than independent third-party evaluation. The company also published the work as a Hugging Face blog post with limited technical detail, so quantization method, training data, and full benchmark protocols are not yet publicly substantiated.
 
-hackernews · doppp · Dec 4, 17:08 · [Discussion](https://news.ycombinator.com/item?id=50763626)
+rss · HuggingFace Blog · Dec 4, 15:30
 
-**Background**: Icewind Dale was released in 2000 by Black Isle Studios, using the Infinity Engine that also powered Baldur&\#x27;s Gate, Baldur&\#x27;s Gate II and Planescape: Torment, and is set in the frozen northern region of the same name in Dungeons &amp; Dragons&\#x27; Forgotten Realms. Unlike Baldur&\#x27;s Gate&\#x27;s companion-driven narrative, it is a combat-focused dungeon crawl with a player-created party, and it was later re-released as an Enhanced Edition. The Digital Antiquarian is Jimmy Maher&\#x27;s long-running blog, started in 2011, devoted to the history of computer entertainment and digital culture, which is why its essays regularly surface on Hacker News.
+**Background**: Physical AI refers to AI systems that perceive and act in the physical world — robots, drones, and industrial automation — rather than operating purely in software. A vision-language-action \(VLA\) model is a foundation model that takes camera images and a natural-language instruction as input and directly outputs robot actions, and π0.5 from Physical Intelligence is one of the best-known open checkpoints in this category. Because VLA models are large and latency-sensitive, shrinking them to fit edge devices such as NVIDIA&\#x27;s Jetson line is an active area of work across the robotics industry.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.filfre.net/">The Digital Antiquarian</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Icewind_Dale_%28region%29">Icewind Dale (region)</a></li>
-<li><a href="https://www.gibberlings3.net/forums/topic/29756-realms-beyond-ashes-of-the-fallen-tb-crpg-35e-kickstarter/">Realms Beyond: Ashes of the Fallen, TB CRPG 3.5e (Kickstarter)</a></li>
+<li><a href="https://www.unite.ai/multiverse-computing-releases-compact-ash-models-for-8-gb-edge-boards/">Multiverse Computing Releases Compact Ash Models for 8 GB ...</a></li>
+<li><a href="https://explainx.ai/blog/multiverse-ash-compact-pi05-edge-vla-december-2026">Ash Robot Model: 60% Smaller π0.5 for Edge | explainx.ai Blog</a></li>
+<li><a href="https://www.nvidia.com/en-us/glossary/generative-physical-ai/">What is Physical AI? | NVIDIA Glossary</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Commenters split between appreciation and fatigue: several said isometric real-time-with-pause combat is a slog that derails replay attempts of Baldur&\#x27;s Gate II and Icewind Dale, with one admitting to brute-forcing Planescape: Torment with a trainer. Others praised Icewind Dale&\#x27;s six-person party as the ideal CRPG size with clean fighter/rogue/mage/cleric coverage, wished for a hybrid of Baldur&\#x27;s Gate II&\#x27;s world depth with solo, Neverwinter Nights-style progression, and one commenter simply confessed a lasting attachment to the game&\#x27;s name despite never having played it.
-
-**Tags**: `#gaming`, `#crpg`, `#game-design`, `#retro-gaming`, `#digital-antiquarian`
+**Tags**: `#Physical AI`, `#robotics`, `#edge AI`, `#foundation models`, `#Hugging Face`
 
 ---
 
 <a id="item-25"></a>
-## [Multiverse Computing&\#x27;s Ash compresses π0.5 robotics model to 1.5B for edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) ⭐️ 6.0/10
+## [Datasette Lite Runs the Full Datasette Server in the Browser via WebAssembly](https://simonwillison.net/2026/Dec/4/datasette-lite/) ⭐️ 6.0/10
 
-Multiverse Computing released Ash on December 4, 2026, publishing it on Hugging Face as a compact Physical AI model for robotics. The release consists of two checkpoints — Ash-Droid \(1.51B parameters\) and Ash-Libero \(1.46B parameters\) — both derived from Physical Intelligence&\#x27;s π0.5 vision-language-action model at roughly 60% of the original size. Vision-language-action models have generally required datacenter-class GPUs, so shrinking one to fit an 8 GB Jetson board pushes capable manipulation policies onto real robots rather than lab servers. If the claimed quality holds up, it lowers the hardware cost barrier for embodied AI and supports the broader industry shift toward small, task-specific models running at the edge. Multiverse Computing claims its reruns score higher than the π0.5 baseline on MolmoSpaces, RoboLab and LIBERO-PRO, and that Ash fits on a Jetson Orin Nano Super with 8 GB of memory where π0.5 exhausted memory — but the claims come from the lab&\#x27;s own evaluations rather than independent replication. The two variants are task-scoped \(Droid for the DROID manipulation setting, Libero for LIBERO benchmarks\) rather than a single general-purpose policy.
+As day four of the Datasette Advent calendar, Simon Willison published a video introduction to Datasette Lite, the project at lite.datasette.io that runs the entire server-side Datasette Python web application inside a browser using WebAssembly and Pyodide. The demo loads the 2019 NYC Squirrel Census CSV and renders the squirrels on a map through the datasette-maplibre plugin. It shows that a full-featured Python data exploration server can be distributed as a zero-install, URL-driven experience, which lowers the barrier for journalists, researchers and casual users to explore open data without setting up a server or even a Python environment. Sharing a link that bundles the data source and plugin installation also hints at a lightweight model for publishing self-contained interactive data apps. The demo URL demonstrates the practical mechanics: a ?csv= parameter points at a remote CSV on GitHub, an &amp;install= parameter pulls in the datasette-maplibre plugin at runtime, and facet parameters plus a \#map= hash position the MapLibre view at New York City. Because everything executes client-side in Pyodide, performance and memory are bounded by the browser tab, and heavy datasets or plugins that need native dependencies remain impractical.
 
-rss · HuggingFace Blog · Dec 4, 15:30
+rss · Simon Willison · Dec 4, 23:34
 
-**Background**: Vision-language-action \(VLA\) models combine a visual encoder, a language backbone and an action head so a robot can map camera images plus a natural-language instruction directly to motor commands. Physical Intelligence&\#x27;s π0.5 is a well-known generalist VLA, but its size makes it impractical for onboard deployment. &\#x27;Physical AI&\#x27; refers to models that act in the physical world — robots, autonomous machines — and edge deployment means running inference on the device itself rather than in the cloud, which keeps latency in the single-digit millisecond range and removes dependence on network connectivity. NVIDIA&\#x27;s Jetson family, including the Orin Nano, is the common hardware target for this class of workload.
+**Background**: Datasette is Simon Willison&\#x27;s open-source tool for exploring and publishing data, normally deployed as a Python server backed by SQLite. Pyodide is a port of CPython to WebAssembly/Emscripten that lets Python code and pure-Python packages from PyPI run directly in the browser, with no server involved. Datasette Lite combines the two so that the whole Datasette application — including plugins — runs in the page; datasette-maplibre is a recently released geospatial plugin that maps latitude/longitude and GeoJSON data using MapLibre GL with OpenFreeMap vector tiles.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model">Ash: a leading Physical AI model built for the edge</a></li>
-<li><a href="https://www.unite.ai/multiverse-computing-releases-compact-ash-models-for-8-gb-edge-boards/">Multiverse Computing Releases Compact Ash Models for 8 GB ...</a></li>
-<li><a href="https://explainx.ai/blog/multiverse-ash-compact-pi05-edge-vla-december-2026">Ash Robot Model: 60% Smaller π0.5 for Edge | explainx.ai Blog</a></li>
-<li><a href="https://developer.nvidia.com/blog/getting-started-with-edge-ai-on-nvidia-jetson-llms-vlms-and-foundation-models-for-robotics">Getting Started with Edge AI on NVIDIA Jetson: LLMs, VLMs ...</a></li>
+<li><a href="https://github.com/simonw/datasette-lite">GitHub - simonw/ datasette - lite : Datasette running in your browser...</a></li>
+<li><a href="https://pyodide.org/en/stable/index.html">Pyodide — Version 314.0.8</a></li>
+<li><a href="https://github.com/datasette/datasette-maplibre">GitHub - datasette/datasette-maplibre: Visualize geospatial ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#robotics`, `#edge-ai`, `#physical-ai`, `#model-release`, `#huggingface`
+**Tags**: `#datasette`, `#webassembly`, `#pyodide`, `#browser-based-python`, `#open-data`
 
 ---
